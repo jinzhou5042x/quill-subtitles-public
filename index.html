@@ -24,7 +24,7 @@ header nav{display:flex;flex-wrap:wrap;gap:4px 20px;font:15px/1.4 var(--ui)}
 </style></head><body><main>
 <header><strong><i class="tile"></i>Quill Subtitles</strong>
 <nav aria-label="Project links"><a href="https://chromewebstore.google.com/detail/bpfhbkkdmommobklkndkfagejfpbnjno">Install from Chrome Web Store</a><a href="https://github.com/jinzhou5042x/quill-subtitles-public#readme">User guide</a></nav></header>
-<p>Install the extension, open YouTube, Netflix, HBO Max, Apple TV, Paramount+, Prime Video, Peacock, Hulu, Disney+, Tubi, The Roku Channel or Pluto TV with English subtitles, or Bilibili or iQIYI with Chinese subtitles, and choose your language. On Windows, macOS and Linux, everything runs in desktop Chrome; no separate app or ZIP is needed. Chrome's own translator needs no account. If a blue <strong>Start … subtitles</strong> button appears on the video, click it; Chrome downloads that language once. To use your ChatGPT plan, open <strong>Settings</strong> (the gear in the popup), choose <strong>ChatGPT</strong> and click <strong>Continue with ChatGPT</strong> and sign in on OpenAI's page.</p>
+<p>Install the extension, open YouTube, Netflix, HBO Max, Apple TV, Paramount+, Prime Video, Peacock, Hulu, Disney+, Tubi, The Roku Channel or Pluto TV with English subtitles, or Bilibili or iQIYI with Chinese subtitles, and choose your language. On Windows, macOS and Linux, everything runs in desktop Chrome; no separate app or ZIP is needed. Chrome's own translator needs no account. If a blue <strong>Start … subtitles</strong> button appears on the video, click it; Chrome downloads that language once. To use another translator, open <strong>Settings</strong> (the gear in the popup) and connect it with your own API key.</p>
 <h1>Terms of Use and Privacy Policy</h1>
 <p class="note">Effective December 29, 2026</p>
 <nav class="contents" aria-label="On this page">
@@ -33,13 +33,13 @@ header nav{display:flex;flex-wrap:wrap;gap:4px 20px;font:15px/1.4 var(--ui)}
 </nav>
 
 <div class="sheet"><p><strong>Independent and unofficial.</strong> Quill Subtitles is not affiliated with, endorsed by, sponsored by or approved by any streaming service, including YouTube/Google, Netflix, Warner Bros. Discovery (HBO Max), Apple, Paramount (also Pluto TV), Amazon (Prime Video), NBCUniversal (Peacock), Hulu, LLC, The Walt Disney Company, Fox (Tubi), Roku, Bilibili and iQIYI, or any of their affiliates. The names of streaming services are trademarks of their owners and are used here only to say which websites this tool works with.</p>
-<p><strong>No server of ours.</strong> Browser translation runs locally in Chrome. Cloud translation goes directly from the extension to your chosen provider. ChatGPT sign-in connects directly to OpenAI. Settings and cached translations stay in your browser profile. Cloud requests include the subtitle content and related information described below. The project does not operate a translation server, user account system or analytics service.</p></div>
+<p><strong>No server of ours.</strong> Browser translation runs locally in Chrome. Cloud translation goes directly from the extension to your chosen provider. Settings and cached translations stay in your browser profile. Cloud requests include the subtitle content and related information described below. The project does not operate a translation server, user account system or analytics service.</p></div>
 
 <h2 id="terms">Terms of Use</h2>
 <p>By installing or using Quill Subtitles (the browser extension, "the Software"), you agree to these terms. If you do not agree, do not use the Software.</p>
 
 <h3 id="does">1. What the Software does</h3>
-<p>The Software works on the streaming websites listed in its description (the "supported services"; at this version YouTube, Netflix, HBO Max, Apple TV, Paramount+, Prime Video, Peacock, Hulu, Disney+, Tubi, The Roku Channel, Pluto TV, Bilibili and iQIYI, and more may be added). It reads the subtitles (English, or Chinese on Bilibili and iQIYI) that a supported service's web player already provides to your browser, translates them with the translator you choose (Chrome's built-in translator, your ChatGPT plan, a cloud API or your local model), and shows the translation over the video. It does not download, record, copy or redistribute video, and it does not circumvent any copy protection.</p>
+<p>The Software works on the streaming websites listed in its description (the "supported services"; at this version YouTube, Netflix, HBO Max, Apple TV, Paramount+, Prime Video, Peacock, Hulu, Disney+, Tubi, The Roku Channel, Pluto TV, Bilibili and iQIYI, and more may be added). It reads the subtitles (English, or Chinese on Bilibili and iQIYI) that a supported service's web player already provides to your browser, translates them with the translator you choose (Chrome's built-in translator, a cloud API or your local model), and shows the translation over the video. It does not download, record, copy or redistribute video, and it does not circumvent any copy protection.</p>
 
 <h3 id="personal">2. Personal, non-commercial use</h3>
 <p>The Software is intended for your personal, non-commercial use only, to help you understand content you are already entitled to watch.</p>
@@ -48,7 +48,7 @@ header nav{display:flex;flex-wrap:wrap;gap:4px 20px;font:15px/1.4 var(--ui)}
 <ul>
 <li>You are solely responsible for making sure that your use of the Software complies with the terms of use of the streaming service you watch, the terms of any translation service you select, and the laws that apply to you.</li>
 <li>Subtitles and translations may be protected by copyright. Do not copy, publish, share or sell them.</li>
-<li>You are responsible for any account, quota or charges with the translation services you use, including your ChatGPT plan allowance and Google Cloud API billing.</li>
+<li>You are responsible for any account, quota or charges with the translation services you use, including what their APIs bill you.</li>
 </ul>
 
 <h3 id="quality">4. Translation quality</h3>
@@ -77,8 +77,6 @@ header nav{display:flex;flex-wrap:wrap;gap:4px 20px;font:15px/1.4 var(--ui)}
 <li><strong>Cached translations</strong>, stored in the extension's IndexedDB, with subtitle identifiers and timing. Cache identifiers are hashes of the subtitles, the target language and the translator settings.</li>
 <li><strong>What is left in your accounts:</strong> services that answer an ordinary API key (DeepSeek, Kimi, OpenRouter, DeepL, ElevenLabs, Fish Audio, Deepgram, Soniox) are asked, with your key, for your balance or this month’s use, to show it to you. It is kept in this browser only until Chrome closes. No costs are estimated or recorded.</li>
 <li><strong>What each saved video is:</strong> for every video with saved translations, whether it is a Short or a longer video, its length, how far you watched and when you last did, under a hashed identifier, without its title or address. Nothing is saved from incognito windows, if you allow the extension there. Kept only in this browser, to clear the videos you are least likely to watch again first when the cache is full.</li>
-<li><strong>ChatGPT account metadata:</strong> your verified account identifier and email, issued application registration ID, a random stable identifier for this browser profile, selected model and reasoning effort, and welcome acknowledgement are saved locally. They let you choose a saved account for later sign-in.</li>
-<li><strong>ChatGPT credentials:</strong> access, refresh and ID tokens, granted scopes and expiry information stay only in a dedicated worker's memory. They are not written to Chrome storage or exposed to video pages. They are lost when Chrome fully exits or the extension reloads.</li>
 </ul>
 <p>The extension does not read streaming account passwords or payment details, or collect general browser history. It processes supported video pages, and any other page only while you have it translate a live stream there. Cached subtitle content can reveal what you watched.</p>
 
@@ -91,9 +89,7 @@ header nav{display:flex;flex-wrap:wrap;gap:4px 20px;font:15px/1.4 var(--ui)}
 <li><strong>DeepL, Azure Translator, Qwen-MT, Hy-MT3:</strong> requests go directly to the service you choose, authenticated with your key: the subtitle text and the languages, for DeepL also the lines around as context. DeepL’s free plan may use what is sent to train its models.</li>
 <li><strong>Ollama and TranslateGemma:</strong> the model runs on your own computer, or on the Ollama server whose address you enter. Subtitle text goes to that server only. When you choose a model that is not there yet, the extension asks Ollama to download it, from ollama.com or Hugging Face; neither gets any subtitle text.</li>
 <li><strong>OpenAI, Claude, Gemini, DeepSeek, Qwen, Kimi, OpenRouter, or a custom API:</strong> requests go directly to the API server you configure. They include the requested dialogue, nearby dialogue and any saved translations as context, the target language, the video title when available and translation instructions. An API key is sent to that server to authenticate requests. A local model uses the local server you provide. Cloud providers process requests under their own account terms and privacy policies. On the free tier of the Gemini API, Google may use what is sent to improve its products, and people may review it (<a href="https://aistudio.google.com/docs/terms">Gemini API terms</a>). OpenRouter passes requests on to the company that runs the chosen model.</li>
-<li><strong>ChatGPT subscription:</strong> sign-in and token renewal go directly to <code>auth.openai.com</code>. Translation requests go directly to <code>api.openai.com</code>, with subtitle windows, nearby dialogue and saved translations as context, the video title when available, target language and instructions. Requests use <code>store: false</code>; provider retention is governed by <a href="https://openai.com/policies/privacy-policy/">OpenAI's Privacy Policy</a> and your account terms. Translation uses the ChatGPT allowance you authorize.</li>
-<li><strong>Sign-in callback:</strong> during login, a temporary Chrome rule redirects the exact <code>127.0.0.1:1455/auth/callback</code> navigation in the sign-in tab to an extension page. It receives the one-time authorization code, checks the pending login and clears the URL query. No local server or native application is started. The rule is removed after completion, cancellation or timeout.</li>
-<li>External providers receive connection and authentication information, including your IP address. Links, downloads and sign-in pages connect to the respective third parties. No project-operated server relays translation requests. The extension does not automatically switch to a paid provider.</li>
+<li>External providers receive connection and authentication information, including your IP address. Links and downloads connect to the respective third parties. No project-operated server relays translation requests. The extension does not automatically switch to a paid provider.</li>
 </ul>
 
 <h3 id="api-keys">How your API key is protected</h3>
@@ -108,10 +104,10 @@ header nav{display:flex;flex-wrap:wrap;gap:4px 20px;font:15px/1.4 var(--ui)}
 
 <h3 id="stored">What is stored, and how to remove it</h3>
 <p>Completed translations are cached in the browser, with a limit of 100,000 subtitle lines. <strong>Settings → More → Saved translations → Clear…</strong> removes this cache. <strong>Remove</strong> deletes the selected provider configuration and its saved key. Settings, keys and translations remain in local browser storage until removed. Uninstalling the extension removes its browser storage.</p>
-<p><strong>Sign out</strong> immediately discards this extension's in-memory credentials for the selected ChatGPT account and asks OpenAI to revoke its refresh token. If remote revocation cannot be confirmed, the settings page says so. You can also manage the connection in <a href="https://chatgpt.com/settings/usage">ChatGPT usage settings</a>. Other applications' logins are independent. Non-secret account metadata remains for later sign-in; uninstalling removes it. Removing local data does not delete provider records, OpenAI website cookies or Chrome's shared language packs.</p>
+<p>Removing local data does not delete a provider's own records or Chrome's shared language packs.</p>
 
 <h3 id="folder">Optional database folder and TXT export</h3>
-<p>If you choose a subtitle database folder, the extension creates a <code>quill-subtitles-db</code> subfolder and saves readable original subtitle cues and translations there. A content hash separates each source, target language, translator, model and server. API keys and account tokens are never included. The directory handle is stored in the extension’s IndexedDB and access remains subject to Chrome’s file permissions. A disconnected or unreadable database pauses new translation until you reconnect it or select browser storage.</p>
+<p>If you choose a subtitle database folder, the extension creates a <code>quill-subtitles-db</code> subfolder and saves readable original subtitle cues and translations there. A content hash separates each source, target language, translator, model and server. API keys are never included. The directory handle is stored in the extension’s IndexedDB and access remains subject to Chrome’s file permissions. A disconnected or unreadable database pauses new translation until you reconnect it or select browser storage.</p>
 <p>Folder files are not subject to the browser cache’s 100,000-line limit and are not automatically deleted. Disconnecting the folder or uninstalling the extension leaves them on disk. <strong>Settings → More → Saved translations → Clear…</strong> removes translation files from the connected database and browser cache, retaining original subtitle files and unrelated files. The download button in the popup saves a local copy of the current original and translation; exported files also remain until you delete them. No folder files or exports are sent to the developers.</p>
 
 <h3 id="sharing">Sale and sharing</h3>
@@ -137,9 +133,7 @@ header nav{display:flex;flex-wrap:wrap;gap:4px 20px;font:15px/1.4 var(--ui)}
 
 <h2>Third-party notices</h2>
 <ul>
-<li><a href="https://github.com/panva/jose">jose</a> verifies OpenAI ID tokens. It is bundled under the MIT License; the packaged extension includes its <code>THIRD_PARTY_LICENSE.txt</code>.</li>
 <li><a href="https://cloud.google.com/translate">Google Cloud Translation</a> is an external service used with your own API key.</li>
-<li><a href="https://developers.openai.com/siwc/token-sharing-open-source">Sign in with ChatGPT</a> and the OpenAI API are external services. Quill Subtitles is an independent application.</li>
 </ul>
 <p class="note">YouTube, Netflix, HBO Max, Apple TV, Paramount+, Prime Video, Peacock, Hulu, Disney+, Tubi, The Roku Channel, Pluto TV, Bilibili and iQIYI are trademarks of their owners. All other trademarks belong to their respective owners.</p>
 </main></body></html>
