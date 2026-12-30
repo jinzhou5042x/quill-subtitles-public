@@ -4,7 +4,7 @@
 
 ## English
 
-Bilingual subtitles for YouTube, Netflix, HBO Max, Apple TV, Paramount+, Prime Video, Peacock, Hulu, Disney+ (including Hulu content on Disney+), Tubi, The Roku Channel and Pluto TV, and for Chinese videos on Bilibili and iQIYI (both off until you turn them on in **Settings → Sites**). The original subtitles (English, or Chinese on those two) appear alongside your chosen translation.
+Bilingual subtitles for YouTube, Netflix, HBO Max, Apple TV, Paramount+, Prime Video, Peacock, Hulu, Disney+ (including Hulu content on Disney+), discovery+, Tubi, The Roku Channel and Pluto TV, and for Chinese videos on Bilibili and iQIYI (both off until you turn them on in **Settings → Sites**). The original subtitles (English, or Chinese on those two) appear alongside your chosen translation.
 
 [Chrome Web Store](https://chromewebstore.google.com/detail/bpfhbkkdmommobklkndkfagejfpbnjno) · [Issues](https://github.com/jinzhou5042x/quill-subtitles-public/issues) · [Terms & Privacy](https://jinzhou5042x.github.io/quill-subtitles-public/)
 
@@ -26,7 +26,7 @@ On the video, **−** slows down and **+** (or **=**) speeds up by 0.05×, withi
 
 YouTube supports recorded videos, playlists, Shorts and directly opened embedded players with English manual or automatic captions. The extension reads declared caption files and native player responses, and can recover an already-loaded English caption request. If direct retrieval fails, it briefly loads English captions through the native player, then restores the original caption switch and any active language. This does not require clicking Subtitles. The attempt is bounded, and explicit caption changes by the viewer take priority. If a caption response is empty or unreadable, the popup reports a capture failure with Retry; the diagnostics (popup → **Report an issue**) include the response reason without signed request URLs. Videos without English captions are not supported; ongoing live streams work through **Transcribe** only.
 
-On Peacock and HBO Max, plans with ads work too: the subtitles disappear during each ad break and continue at the right line after it. On Peacock, seeking past an ad lets Peacock play that ad as usual. On HBO Max, the preview of the next episode and featurettes after an episode show no subtitles. Their own subtitles can stay off.
+On Peacock, HBO Max and discovery+, plans with ads work too: the subtitles disappear during each ad break and continue at the right line after it. On Peacock, seeking past an ad lets Peacock play that ad as usual. On HBO Max and discovery+, the preview of the next episode and featurettes after an episode show no subtitles. Their own subtitles can stay off.
 
 On Apple TV, the subtitles follow the episode or film itself: nothing shows during the Apple TV logo, the promo before it or the end cards. Apple TV's own subtitles can stay off.
 
@@ -78,7 +78,7 @@ The list says how much each model downloads. A model should fit in the memory of
 
 In **Settings → Read aloud**, choose a speech service, paste your own key and click **Connect**. The translated lines are then read aloud in time with the subtitles, and the video's own sound is off (or low, or left as it is: **The video's own sound**). The services are ElevenLabs, Qwen, MiniMax, Google Cloud, Fish Audio and Gemini; the list shows those that speak your language, the recommended one first, each with what an episode costs. Choose a voice of your language and listen to it there; turn it on or off, or change the service and the voice, there or in the popup. There **Translate**, **Read aloud** and **Transcribe** each have a switch: off, everything belonging to it says **Off** and nothing is spent on it (without Translate the original is shown alone). Read aloud reads the translation, so it needs Translate.
 
-One voice reads every character. A line too long for its moment is read a little faster, and a few in dense dialogue are left out. The service charges your account: an episode is about 9,000 characters in Chinese and up to 25,000 in other languages. Like a paid translation, the voice is prepared up to 3 minutes ahead of you and goes on when a minute and a half is left, so an episode you leave early is not paid for to its end. Lines already read are kept in your browser and not charged again. Music and effects are part of the video's own sound, so they go off with it.
+One voice reads every character. A line too long for its moment is read a little faster, and a few in dense dialogue are left out. The service charges your account: an episode is about 9,000 characters in Chinese and up to 25,000 in other languages. Like a paid translation, the voice is prepared up to 3 minutes ahead of you and goes on when a minute and a half is left, so an episode you leave early is not paid for to its end. A tab you are not looking at buys no translations (unless it is reading aloud), and after 3 hours without a touch of the mouse or keyboard the next episode waits for you. Lines already read are kept in your browser and not charged again. Music and effects are part of the video's own sound, so they go off with it.
 
 ### Translate a live stream
 
@@ -93,7 +93,7 @@ Pause, and the words stay where they are; jump back or ahead, and the old ones g
 
 **Free, on your own computer:** choose **Ollama** in the same list. It runs an open speech recognition model on your graphics card: no key, no cost, and the sound never leaves your computer. Install [Ollama](https://ollama.com/download), copy the one line that lets this extension in, then click **Download and use**. We recommend Qwen3-ASR 1.7B (2.5 GB, about 3 GB of graphics memory); LFM3-Audio 2B is smaller (1.7 GB) and makes a few more mistakes. On our graphics card (16 GB) the words came 0.3 to 0.6 seconds behind the voice. In our short test with synthetic commentary, Qwen3-ASR got 1 to 3% of the English words wrong and about 14% of the Chinese characters. A computer that cannot keep up leaves words out rather than showing them late, and the popup says when it is too slow.
 
-You pay the service by the hour (about $0.12 to $0.30, see the list) and your translator as usual. One tab is transcribed at a time: starting it in another tab stops it in the first. Nothing is sent while a tab is silent (AssemblyAI charges for that time too), and it stops by itself after 5 hours. These lines are not saved; **Download original subtitles (.txt)** saves them as text while the page is open.
+You pay the service by the hour (about $0.12 to $0.30, see the list) and your translator as usual. One tab is transcribed at a time: starting it in another tab stops it in the first. Nothing is sent while a tab is silent (AssemblyAI charges for that time too), it waits once its tab has been out of sight for 15 minutes, until you come back, and it stops by itself after 5 hours. These lines are not saved; **Download original subtitles (.txt)** saves them as text while the page is open.
 
 ### How much is left in my account?
 
@@ -129,7 +129,7 @@ For other problems, [open an issue](https://github.com/jinzhou5042x/quill-subtit
 
 ## 中文
 
-为 YouTube、Netflix、HBO Max、Apple TV、Paramount+、Prime Video、Peacock、Hulu、Disney+（包括 Disney+ 内的 Hulu 内容）、Tubi、The Roku Channel 和 Pluto TV 显示双语字幕，视频需要有英文字幕；B 站（Bilibili）和爱奇艺（iQIYI）的中文视频也支持，把中文字幕翻译成你的语言（这两个网站默认关闭，在 **Settings → Sites** 打开）。
+为 YouTube、Netflix、HBO Max、Apple TV、Paramount+、Prime Video、Peacock、Hulu、Disney+（包括 Disney+ 内的 Hulu 内容）、discovery+、Tubi、The Roku Channel 和 Pluto TV 显示双语字幕，视频需要有英文字幕；B 站（Bilibili）和爱奇艺（iQIYI）的中文视频也支持，把中文字幕翻译成你的语言（这两个网站默认关闭，在 **Settings → Sites** 打开）。
 
 [Chrome 应用商店](https://chromewebstore.google.com/detail/bpfhbkkdmommobklkndkfagejfpbnjno) · [反馈问题](https://github.com/jinzhou5042x/quill-subtitles-public/issues) · [条款与隐私](https://jinzhou5042x.github.io/quill-subtitles-public/)
 
@@ -151,7 +151,7 @@ Windows、macOS、Linux 都只需要桌面版 Chrome 扩展，不用另下 ZIP �
 
 YouTube 支持带英文手动字幕或自动字幕的录播视频、播放列表、Shorts，以及直接打开的嵌入播放器页面。扩展读取声明的字幕文件和播放器响应，也会尝试恢复播放器此前已加载的英文字幕请求，直接读取失败时，会短暂调用原生播放器加载英文字幕，然后恢复原字幕开关及原先开启的语言，不需要手动点击 Subtitles。每个视频最多自动尝试四次；用户主动切换字幕时优先保留用户的选择。字幕响应为空或格式无法解析时，会显示读取失败并提供 Retry；诊断信息（弹窗 → **Report an issue**）包含具体响应原因，不包含带签名的请求链接。没有英文字幕的视频暂不支持；正在进行的直播请用 **Transcribe**。
 
-Peacock 和 HBO Max 有广告的套餐也能用：广告期间字幕自动隐藏，广告结束后从正确的那一句继续。Peacock 上跳过广告位置时会照常播放那段广告；HBO Max 正片后面的下集预告和花絮不显示字幕。两者自带字幕都可以保持关闭。
+Peacock、HBO Max 和 discovery+ 有广告的套餐也能用：广告期间字幕自动隐藏，广告结束后从正确的那一句继续。Peacock 上跳过广告位置时会照常播放那段广告；HBO Max 和 discovery+ 正片后面的下集预告和花絮不显示字幕。它们的自带字幕都可以保持关闭。
 
 Apple TV 上字幕只跟随正片：开头的 Apple TV 标志、正片前的宣传片和片尾卡片期间不显示字幕。Apple TV 自带字幕可以保持关闭。
 
@@ -189,7 +189,7 @@ B 站（www.bilibili.com/video/…）默认关闭（关闭时弹窗里的下载�
 
 在 **Settings → Read aloud** 选一个语音服务，填入自己的 key，点 **Connect**。之后译文会跟着字幕念出来，视频自己的声音默认关掉（也可以调低或保持不变，见 **The video's own sound**）。可选 ElevenLabs、Qwen、MiniMax、Google Cloud、Fish Audio 和 Gemini；列表只显示会说你的语言的服务，推荐的排在最前，并写明一集大约多少钱。声线可以在这里挑选和试听；开关、切换服务和声线在这里和弹窗里都可以。弹窗里 **Translate**、**Read aloud** 和 **Transcribe** 各有一个开关：关掉后，它的选项都显示 **Off**，也不再产生费用（关掉 Translate 时只显示原文）。Read aloud 念的是译文，所以要先打开 Translate。
 
-所有角色由同一个声音念。太长的句子会稍微加快，对白很密时会漏掉少数几句。语音服务向你的账号收费：一集中文约 9,000 个字符，其他语言最多约 25,000 个。和付费翻译一样，语音最多提前准备 3 分钟，剩 1.5 分钟时再补，中途不看了也不会为整集付费。念过的句子存在浏览器里，再看不重复收费。音乐和音效与原声在同一条音轨里，会一起关掉。
+所有角色由同一个声音念。太长的句子会稍微加快，对白很密时会漏掉少数几句。语音服务向你的账号收费：一集中文约 9,000 个字符，其他语言最多约 25,000 个。和付费翻译一样，语音最多提前准备 3 分钟，剩 1.5 分钟时再补，中途不看了也不会为整集付费。没有显示在屏幕上的标签页不会花钱翻译（正在朗读时除外），3 小时没碰过鼠标或键盘，下一集会等你回来再翻译。念过的句子存在浏览器里，再看不重复收费。音乐和音效与原声在同一条音轨里，会一起关掉。
 
 ### 翻译直播
 
@@ -204,7 +204,7 @@ B 站（www.bilibili.com/video/…）默认关闭（关闭时弹窗里的下载�
 
 **免费，在自己电脑上运行：** 在同一个列表里选 **Ollama**。它用你的显卡运行开源语音识别模型：不用 key，不花钱，声音不离开你的电脑。先安装 [Ollama](https://ollama.com/download)，复制那一行命令让它允许本扩展访问，再点 **Download and use**。推荐 Qwen3-ASR 1.7B（2.5 GB，约占 3 GB 显存）；LFM3-Audio 2B 更小（1.7 GB），错误稍多。在我们的显卡（16 GB）上，文字比声音晚 0.3 到 0.6 秒。用合成的解说做的小测试里，Qwen3-ASR 英文错词 1% 到 3%，中文错字约 14%。电脑跟不上时会跳过一些话，而不是很晚才显示；实在太慢时，弹窗会直接说明。
 
-识别服务按小时收费（约 $0.12 到 $0.30，见列表），翻译照常计费。同一时间只转写一个标签页：在另一个标签页开始，之前那个就停止。标签页没有声音时不发送任何内容（AssemblyAI 这段时间也收费），连续 5 小时后自动停止。直播字幕不会保存；页面还开着时可以用 **Download original subtitles (.txt)** 存成文本。
+识别服务按小时收费（约 $0.12 到 $0.30，见列表），翻译照常计费。同一时间只转写一个标签页：在另一个标签页开始，之前那个就停止。标签页没有声音时不发送任何内容（AssemblyAI 这段时间也收费），标签页 15 分钟没有显示在屏幕上就暂停，你回来时继续，连续 5 小时后自动停止。直播字幕不会保存；页面还开着时可以用 **Download original subtitles (.txt)** 存成文本。
 
 ### 账户里还剩多少？
 
@@ -240,7 +240,7 @@ OpenAI、Claude、Gemini、Google Cloud、Azure、Qwen、MiniMax 和 AssemblyAI 
 
 ## Español
 
-Subtítulos bilingües para YouTube, Netflix, HBO Max, Apple TV, Paramount+, Prime Video, Peacock, Hulu, Disney+ (incluido el contenido de Hulu en Disney+), Tubi, The Roku Channel y Pluto TV. El video debe tener subtítulos en inglés; en Bilibili e iQIYI (desactivados hasta que los actives en **Settings → Sites**), los videos chinos con subtítulos en chino.
+Subtítulos bilingües para YouTube, Netflix, HBO Max, Apple TV, Paramount+, Prime Video, Peacock, Hulu, Disney+ (incluido el contenido de Hulu en Disney+), discovery+, Tubi, The Roku Channel y Pluto TV. El video debe tener subtítulos en inglés; en Bilibili e iQIYI (desactivados hasta que los actives en **Settings → Sites**), los videos chinos con subtítulos en chino.
 
 [Chrome Web Store](https://chromewebstore.google.com/detail/bpfhbkkdmommobklkndkfagejfpbnjno) · [Reportar un problema](https://github.com/jinzhou5042x/quill-subtitles-public/issues) · [Términos y privacidad](https://jinzhou5042x.github.io/quill-subtitles-public/)
 
@@ -262,7 +262,7 @@ En el video, **−** reduce la velocidad y **+** (o **=**) la aumenta en 0,05×,
 
 YouTube admite videos grabados, listas, Shorts y reproductores insertados abiertos directamente, con subtítulos en inglés manuales o automáticos. La extensión lee los archivos declarados y las respuestas del reproductor y puede recuperar una solicitud de subtítulos ya cargada. Si falla la lectura directa, carga brevemente los subtítulos en inglés mediante el reproductor y restaura el interruptor y el idioma activo anteriores, sin necesidad de pulsar Subtitles. Se intenta automáticamente hasta cuatro veces por video y los cambios explícitos del usuario tienen prioridad. Si la respuesta está vacía o no se puede interpretar, muestra un error de lectura y Retry; los diagnósticos (**Report an issue** en la ventana) incluyen el motivo sin enlaces firmados. Los videos sin subtítulos en inglés no se admiten; las emisiones en directo funcionan solo con **Transcribe**.
 
-En Peacock y HBO Max también funcionan los planes con anuncios: los subtítulos desaparecen durante cada pausa publicitaria y siguen en la línea correcta después. En Peacock, al saltar más allá de un anuncio, Peacock lo reproduce como siempre. En HBO Max, el avance del siguiente episodio y los extras tras el episodio no muestran subtítulos. Los subtítulos propios de ambos pueden quedarse desactivados.
+En Peacock, HBO Max y discovery+ también funcionan los planes con anuncios: los subtítulos desaparecen durante cada pausa publicitaria y siguen en la línea correcta después. En Peacock, al saltar más allá de un anuncio, Peacock lo reproduce como siempre. En HBO Max y discovery+, el avance del siguiente episodio y los extras tras el episodio no muestran subtítulos. Sus subtítulos propios pueden quedarse desactivados.
 
 En Apple TV, los subtítulos siguen al episodio o la película: no se muestran durante el logotipo de Apple TV, la promoción previa ni los créditos finales. Los subtítulos propios de Apple TV pueden quedarse desactivados.
 
@@ -298,7 +298,7 @@ La lista indica cuánto descarga cada modelo. Conviene que quepa en la memoria d
 
 En **Settings → Read aloud**, elige un servicio de voz, pega tu propia clave y pulsa **Connect**. Las líneas traducidas se leen en voz alta al ritmo de los subtítulos y el sonido del video se apaga (o queda bajo, o sin cambios: **The video's own sound**). Los servicios son ElevenLabs, Qwen, MiniMax, Google Cloud, Fish Audio y Gemini; la lista muestra los que hablan tu idioma, primero el recomendado, con lo que cuesta un episodio. Ahí mismo puedes elegir una voz de tu idioma y probarla; se activa, se desactiva o se cambia de servicio y de voz ahí o en la ventana de la extensión. En ella **Translate**, **Read aloud** y **Transcribe** tienen cada uno su interruptor: apagado, todo lo suyo dice **Off** y no gasta nada (sin Translate se muestra solo el original). Read aloud lee la traducción, así que necesita Translate.
 
-Una sola voz lee a todos los personajes. Una línea demasiado larga se lee algo más rápido y, en diálogos muy densos, alguna se omite. El servicio cobra a tu cuenta: un episodio son unos 9.000 caracteres en chino y hasta 25.000 en otros idiomas. Como una traducción de pago, la voz se prepara hasta 3 minutos por delante y sigue cuando queda minuto y medio, así que no pagas entero un episodio que dejas a medias. Las líneas ya leídas se guardan en el navegador y no se cobran otra vez. La música y los efectos forman parte del sonido del video y se apagan con él.
+Una sola voz lee a todos los personajes. Una línea demasiado larga se lee algo más rápido y, en diálogos muy densos, alguna se omite. El servicio cobra a tu cuenta: un episodio son unos 9.000 caracteres en chino y hasta 25.000 en otros idiomas. Como una traducción de pago, la voz se prepara hasta 3 minutos por delante y sigue cuando queda minuto y medio, así que no pagas entero un episodio que dejas a medias. Una pestaña que no estás viendo no compra traducciones (salvo si está leyendo en voz alta), y tras 3 horas sin tocar el ratón ni el teclado el siguiente episodio te espera. Las líneas ya leídas se guardan en el navegador y no se cobran otra vez. La música y los efectos forman parte del sonido del video y se apagan con él.
 
 ### Traducir una emisión en directo
 
@@ -313,7 +313,7 @@ Al pausar, las palabras se quedan donde están; al saltar atrás o adelante, las
 
 **Gratis, en tu propio equipo:** elige **Ollama** en la misma lista. Ejecuta un modelo abierto de reconocimiento de voz en tu tarjeta gráfica: sin clave, sin coste, y el sonido no sale de tu equipo. Instala [Ollama](https://ollama.com/download), copia la línea que deja entrar a esta extensión y pulsa **Download and use**. Recomendamos Qwen3-ASR 1.7B (2,5 GB, unos 3 GB de memoria gráfica); LFM3-Audio 2B es más pequeño (1,7 GB) y se equivoca algo más. En nuestra tarjeta (16 GB) las palabras llegaron entre 0,3 y 0,6 segundos por detrás de la voz. En nuestra breve prueba con comentarios sintéticos, Qwen3-ASR falló entre el 1 y el 3 % de las palabras en inglés y cerca del 14 % de los caracteres chinos. Un equipo que no da abasto omite palabras en vez de mostrarlas tarde, y la ventana avisa si es demasiado lento.
 
-El servicio cobra por hora (entre unos $0.12 y $0.30, según la lista) y tu traductor, como siempre. Se transcribe una sola pestaña a la vez: al empezar en otra, la primera se detiene. No se envía nada mientras la pestaña está en silencio (AssemblyAI cobra también ese tiempo), y se detiene sola a las 5 horas. Las líneas en directo no se guardan; **Download original subtitles (.txt)** las guarda como texto mientras la página siga abierta.
+El servicio cobra por hora (entre unos $0.12 y $0.30, según la lista) y tu traductor, como siempre. Se transcribe una sola pestaña a la vez: al empezar en otra, la primera se detiene. No se envía nada mientras la pestaña está en silencio (AssemblyAI cobra también ese tiempo), espera cuando su pestaña lleva 15 minutos sin verse, hasta que vuelves, y se detiene sola a las 5 horas. Las líneas en directo no se guardan; **Download original subtitles (.txt)** las guarda como texto mientras la página siga abierta.
 
 ### ¿Cuánto me queda en la cuenta?
 
