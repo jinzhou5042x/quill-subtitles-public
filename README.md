@@ -107,7 +107,7 @@ Yes, for this use. The key is encrypted (AES-256-GCM) before it is saved on your
 
 ### Never made an API key?
 
-In **Translate**, **Read aloud** and **Transcribe**, open the service you want and click **Get a key…** beside the key field. A small window says what a key is and what it costs, and has a text to copy. Paste that text into ChatGPT, Claude, Gemini or another AI chat: it then guides you one step at a time, from the account to the key. The text already says which service, page, model and permissions are needed. Never paste the key itself into a chat: it belongs only in Quill Subtitles.
+In **Translate**, **Read aloud** and **Transcribe**, open the service you want. At the bottom of the page, under **Don’t know how to get an API key for …? Ask your AI!**, is a prompt for that service: click **Copy the prompt** (click the heading to read it first). Paste it into ChatGPT, Claude, Gemini or another AI chat: it looks up the current steps on the web and guides you one step at a time to the key. The prompt already says which service, page and permissions are needed. Never paste the key itself into a chat: it belongs only in Quill Subtitles. The heading and the prompt fit what you have chosen. For **Ollama** and **TranslateGemma**, the AI first checks whether your computer is strong enough, then guides you through installing Ollama. That prompt, and the one for **Other or local server**, contains your system, approximate memory and graphics card. Chrome’s own translator needs no setup, so nothing is shown there.
 
 ### Get a Google API key
 
@@ -218,7 +218,7 @@ OpenAI、Claude、Gemini、Google Cloud、Azure、Qwen、MiniMax 和 AssemblyAI 
 
 ### 没申请过 API key？
 
-在 **Translate**、**Read aloud** 或 **Transcribe** 里点开想用的服务，点 key 输入框旁边的 **Get a key…**。小窗口会说明 key 是什么、大概花多少钱，并给出一段文字：点 **Copy the text** 复制，粘贴给 ChatGPT、Claude、Gemini 或别的 AI，它会从注册账号到拿到 key，一步一步带着你做。这段文字里已经写好了是哪个服务、哪个页面、用什么模型、需要哪些权限。key 本身不要发给 AI，只粘贴到 Quill Subtitles 里。
+在 **Translate**、**Read aloud** 或 **Transcribe** 里点开想用的服务。页面最下面的 **Don’t know how to get an API key for …? Ask your AI!** 里有给这个服务写好的 prompt：点 **Copy the prompt** 复制（点标题可以展开看全文），粘贴给 ChatGPT、Claude、Gemini 或别的 AI，它会先上网查最新的获取方法，再一步一步带着你拿到 key。prompt 里已经写好了是哪个服务、哪个页面、需要哪些权限。key 本身不要发给 AI，只粘贴到 Quill Subtitles 里。标题和 prompt 会跟着你选的东西变：选 **Ollama** 或 **TranslateGemma** 时，AI 会先判断你的电脑带不带得动，再教你安装 Ollama。这份 prompt 和 **Other or local server** 的 prompt 里写有你的系统、大致内存和显卡。Chrome 自带的翻译不用设置，所以那里不显示。
 
 ### Google API key 怎么申请
 
@@ -327,7 +327,7 @@ Sí, para este uso. La clave se cifra (AES-256-GCM) antes de guardarse en tu equ
 
 ### ¿Nunca has creado una clave API?
 
-En **Translate**, **Read aloud** o **Transcribe**, abre el servicio que quieras y pulsa **Get a key…**, junto al campo de la clave. Una ventana explica qué es una clave y cuánto cuesta, y trae un texto para copiar. Pégalo en ChatGPT, Claude, Gemini u otro chat de IA: te guía paso a paso, desde la cuenta hasta la clave. El texto ya dice qué servicio, página, modelo y permisos hacen falta. No pegues nunca la clave en un chat: va solo en Quill Subtitles.
+En **Translate**, **Read aloud** o **Transcribe**, abre el servicio que quieras. Al final de la página, en **Don’t know how to get an API key for …? Ask your AI!**, está el prompt para ese servicio: pulsa **Copy the prompt** (pulsa el título para leerlo entero). Pégalo en ChatGPT, Claude, Gemini u otro chat de IA: busca en la web los pasos actuales y te guía uno a uno hasta la clave. El texto ya dice qué servicio, página y permisos hacen falta. No pegues nunca la clave en un chat: va solo en Quill Subtitles. El título y el prompt se adaptan a lo que has elegido. Con **Ollama** y **TranslateGemma**, la IA comprueba primero si tu equipo es lo bastante potente y luego te guía para instalar Ollama. Ese prompt y el de **Other or local server** incluyen tu sistema, la memoria aproximada y la tarjeta gráfica. El traductor de Chrome no necesita nada, así que ahí no aparece.
 
 ### Conseguir una clave de Google
 
