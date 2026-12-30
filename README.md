@@ -60,7 +60,7 @@ Click the gear icon at the top of the popup. Its views are across the top: **Tra
 | Kimi | Your API key and region (International or China: a key works only on the platform it was made on) |
 | Other or local server | An OpenAI-compatible Chat Completions base URL and model; key optional for your local server |
 
-In Settings, click your provider under **AI models** or **Translation services**, paste your key and click **Connect**. **Model** lists that provider's current models (**Other model…** takes any name), and **Thinking** the levels the chosen model accepts: the one marked recommended suits subtitles on that model (the lowest is enough for strong models; most small ones translate better with more, which is slower and costs a little more). Once connected, a new model or thinking level is tested and saved as soon as you pick it. Connect sends one short test line (which may use paid quota); only a key that answers is saved, and subtitles then switch to that service. A key that fails is reported and never replaces one that works. The key is saved encrypted in this browser profile, so it stays after Chrome restarts; settings show only its last four characters. It is sent only to that provider's server, never to the video website or anyone else. Changing the API server requires entering the key again. **Remove** deletes it. The encryption protects a copied profile folder; it cannot protect against malware already running on your computer, so set a spending limit with your provider.
+In Settings, click your provider under **AI models** or **Translation services**, paste your key and click **Connect**. **Model** lists that provider's current models (**Other model…** takes any name), and **Thinking** the levels the chosen model accepts: the one marked recommended suits subtitles on that model (the lowest is enough for strong models; most small ones translate better with more, which is slower and costs a little more). Once connected, a new model or thinking level is tested and saved as soon as you pick it. Connect sends one short test line (which may use paid quota); once it answers, subtitles switch to that service. A key that fails is saved too, marked **Failed** with the reason: put right what is missing in your account and click Connect again, without pasting it. It never replaces one that works. **Set a monthly budget with your provider, one that stops the charges at its limit** (an alert alone does not), and turn off automatic top-ups: without a limit, a key can drain your card without you noticing. The key is saved encrypted in this browser profile, so it stays after Chrome restarts; settings show only its last four characters. It is sent only to that provider's server, never to the video website or anyone else. Changing the API server requires entering the key again. **Remove** deletes it. The encryption protects a copied profile folder; it cannot protect against malware already running on your computer, so set a spending limit with your provider.
 
 Google Cloud is fast and handled common idioms well in our small test. It does not receive the nearby context sent to LLMs. LLM requests include the video title and nearby dialogue; only the requested subtitle window is translated. Custom HTTPS servers and HTTP servers on localhost are supported. The extension asks for access to the server you select. Your own model server must already be running.
 
@@ -99,7 +99,7 @@ You pay the service by the hour (about $0.12 to $0.30, see the list) and your tr
 
 The extension shows what the service itself says, and estimates nothing. With an ordinary key, DeepSeek, Kimi, Fish Audio and Deepgram tell your balance; DeepL and ElevenLabs the characters left; OpenRouter and Soniox what was used this month. It stands at the foot of the popup, beside the service in Settings, and for all of them in **Settings → More**.
 
-OpenAI, Claude, Gemini, Google Cloud, Azure, Qwen, MiniMax and AssemblyAI do not tell it to an ordinary key: see your account on their own pages (**Manage keys** in Settings leads there).
+OpenAI, Claude, Gemini, Google Cloud, Azure, Qwen, MiniMax and AssemblyAI do not tell it to an ordinary key: see your account on their own pages (the link under the budget warning in Settings leads there).
 
 ### Is my API key safe?
 
@@ -173,7 +173,7 @@ B 站（www.bilibili.com/video/…）默认关闭（关闭时弹窗里的下载�
 
 填写自己的 key，在 **Model** 里选模型（列出该服务商当前的模型，**Other model…** 可填任意名称），在 **Thinking** 里选思考强度（只列出该模型支持的档位；标为 recommended 的一档是按模型定的：强模型用最低档就够，多数小模型需要高一些的档位才翻得好，会慢一点、贵一点），点击 **Connect**。连接后再换模型或强度，选中即测试并保存。Qwen 选择 key 所在的区域即可（新加坡、美国、北京、香港；东京、法兰克福等工作区地址选 **Other** 填写）；Kimi 选择 key 所在的平台（International 或 China），两边的 key 不通用；本地模型填写 `http://localhost:端口/v1`，并先启动自己的模型服务。云端连接使用 HTTPS，选定服务后才请求对应权限。API 费用由服务商收取，与聊天产品订阅通常分开。
 
-**Connect** 会发送一句简短的测试请求（可能使用付费额度），测试通过才保存 key 并让字幕改用这个服务；测试失败会提示原因，不会覆盖原来能用的 key。key 加密保存在当前浏览器配置里，重启 Chrome 后仍然有效；设置页只显示最后四位。key 只发给对应服务商的服务器，不会发给视频网站或其他任何地方。更换服务器需要重新填 key，**Remove** 删除 key。加密能防止配置文件夹被拷走后泄露 key，但挡不住已经在你电脑上运行的恶意软件，建议在服务商那里设置消费上限。
+**Connect** 会发送一句简短的测试请求（可能使用付费额度），测试通过后字幕就改用这个服务。测试失败的 key 也会保存，标为 **Failed** 并写明原因：把账号里缺的弄好，直接再点 Connect 就行，不用重新粘贴；它不会覆盖原来能用的 key。**请在服务商那里设好每月预算，而且要选到了上限就停止扣费的那种**（只提醒的不算），并关掉自动充值：没有上限的话，key 可能在你没注意时刷掉卡里的钱。key 加密保存在当前浏览器配置里，重启 Chrome 后仍然有效；设置页只显示最后四位。key 只发给对应服务商的服务器，不会发给视频网站或其他任何地方。更换服务器需要重新填 key，**Remove** 删除 key。加密能防止配置文件夹被拷走后泄露 key，但挡不住已经在你电脑上运行的恶意软件，建议在服务商那里设置消费上限。
 
 ### 在自己电脑上用开源模型
 
@@ -210,7 +210,7 @@ B 站（www.bilibili.com/video/…）默认关闭（关闭时弹窗里的下载�
 
 这里只显示服务商自己返回的数字，不做任何估算。用普通 key 就能查到的有：DeepSeek、Kimi、Fish Audio、Deepgram 的余额，DeepL 和 ElevenLabs 的剩余字符数，OpenRouter 和 Soniox 的本月用量。数字显示在弹窗底部和设置里该服务的旁边，**Settings → More** 列出全部。
 
-OpenAI、Claude、Gemini、Google Cloud、Azure、Qwen、MiniMax 和 AssemblyAI 不向普通 key 提供这些数据，请到它们自己的网站查看（设置里的 **Manage keys** 会带你过去）。
+OpenAI、Claude、Gemini、Google Cloud、Azure、Qwen、MiniMax 和 AssemblyAI 不向普通 key 提供这些数据，请到它们自己的网站查看（设置里预算提醒旁的链接会带你过去）。
 
 ### API key 安全吗？
 
@@ -282,7 +282,7 @@ Pulsa el icono del engranaje arriba en la ventana de la extensión. Sus vistas e
 
 En **Settings** puedes configurar servicios de traducción (DeepL, con su plan; Azure Translator, con la región de tu recurso; Google Cloud, Qwen-MT y Hy-MT3) o modelos de lenguaje: OpenAI API, Claude API, Gemini, DeepSeek, Qwen, Kimi, OpenRouter (una clave para modelos de muchas empresas) o un servidor compatible con OpenAI Chat Completions. En el nivel gratuito de Gemini, Google puede usar lo que envías para mejorar sus productos, y no está disponible en todos los países. Pulsa tu proveedor en **AI models** o **Translation services**, introduce tu clave, elige el modelo en **Model** (los modelos actuales del proveedor; **Other model…** admite cualquier nombre) y el nivel en **Thinking** (solo los que acepta ese modelo; el marcado como recommended es el adecuado para subtítulos con ese modelo: a los modelos potentes les basta el más bajo; la mayoría de los pequeños traduce mejor con más, algo más lento y caro) y pulsa **Connect**. Una vez conectado, un nuevo modelo o nivel se prueba y se guarda al elegirlo. En Qwen elige la región de tu clave (Singapur, EE. UU., Pekín, Hong Kong; **Other** para la URL de un espacio de trabajo) y en Kimi, su plataforma (International o China); para un modelo local, usa `http://localhost:PUERTO/v1` y arranca tu propio servidor. Las conexiones remotas requieren HTTPS.
 
-La clave se guarda cifrada en este perfil del navegador y se conserva al reiniciar Chrome; los ajustes muestran solo sus cuatro últimos caracteres. Solo se envía al servidor del proveedor, nunca al sitio del video. **Remove** la elimina. Cambiar de servidor requiere introducirla de nuevo. El cifrado protege una copia de la carpeta del perfil, no frente a malware que ya se ejecute en tu equipo: fija un límite de gasto con tu proveedor. **Connect** envía una petición de prueba pequeña que puede consumir cuota de pago; solo se guarda una clave que responde, y entonces los subtítulos pasan a usar ese servicio. Una clave que falla nunca sustituye a una que funciona. La facturación API es independiente de las suscripciones de chat.
+La clave se guarda cifrada en este perfil del navegador y se conserva al reiniciar Chrome; los ajustes muestran solo sus cuatro últimos caracteres. Solo se envía al servidor del proveedor, nunca al sitio del video. **Remove** la elimina. Cambiar de servidor requiere introducirla de nuevo. El cifrado protege una copia de la carpeta del perfil, no frente a malware que ya se ejecute en tu equipo: fija un límite de gasto con tu proveedor. **Connect** envía una petición de prueba pequeña que puede consumir cuota de pago; cuando responde, los subtítulos pasan a usar ese servicio. Una clave que falla también se guarda, marcada como **Failed** con el motivo: arregla lo que falte en tu cuenta y vuelve a hacer clic en Connect, sin pegarla de nuevo. Nunca sustituye a una que funciona. **Fija con tu proveedor un presupuesto mensual que detenga los cargos al llegar al límite** (una alerta no basta) y desactiva las recargas automáticas: sin límite, una clave puede vaciar tu tarjeta sin que te des cuenta. La facturación API es independiente de las suscripciones de chat.
 
 ### Modelos abiertos en tu equipo
 
@@ -319,7 +319,7 @@ El servicio cobra por hora (entre unos $0.12 y $0.30, según la lista) y tu trad
 
 La extensión muestra lo que dice el propio servicio y no estima nada. Con una clave normal, DeepSeek, Kimi, Fish Audio y Deepgram indican tu saldo; DeepL y ElevenLabs, los caracteres que quedan; OpenRouter y Soniox, lo usado este mes. Aparece al pie de la ventana de la extensión, junto al servicio en Settings y, para todos, en **Settings → More**.
 
-OpenAI, Claude, Gemini, Google Cloud, Azure, Qwen, MiniMax y AssemblyAI no lo dicen a una clave normal: consulta tu cuenta en sus páginas (**Manage keys** en Settings te lleva allí).
+OpenAI, Claude, Gemini, Google Cloud, Azure, Qwen, MiniMax y AssemblyAI no lo dicen a una clave normal: consulta tu cuenta en sus páginas (el enlace junto al aviso del presupuesto en Settings te lleva allí).
 
 ### ¿Está segura mi clave API?
 
