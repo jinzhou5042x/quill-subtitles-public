@@ -1,7 +1,11 @@
 # Quill Subtitles
 
+**[English](#en) | [中文](#zh) | [Español](#es)**
+
 <details name="language" open>
 <summary><b>English</b></summary>
+
+<a id="en"></a>
 
 Your language above the English subtitles, on YouTube, Netflix, Disney+, Prime Video, HBO Max, Hulu, Apple TV, Paramount+, Peacock, discovery+, Tubi, The Roku Channel and Pluto TV. Free, no account.
 
@@ -37,6 +41,8 @@ Your key is encrypted on your computer and sent only to that company. [Terms & p
 <details name="language">
 <summary><b>中文</b></summary>
 
+<a id="zh"></a>
+
 在英文字幕上方显示你的语言。支持 YouTube、Netflix、Disney+、Prime Video、HBO Max、Hulu、Apple TV、Paramount+、Peacock、discovery+、Tubi、The Roku Channel 和 Pluto TV。免费，不用注册。
 
 1. 在电脑上[把它加到 Chrome](https://chromewebstore.google.com/detail/bpfhbkkdmommobklkndkfagejfpbnjno)。
@@ -70,6 +76,8 @@ key 加密保存在你的电脑上，只发给那家公司。[条款与隐私](h
 
 <details name="language">
 <summary><b>Español</b></summary>
+
+<a id="es"></a>
 
 Tu idioma encima de los subtítulos en inglés, en YouTube, Netflix, Disney+, Prime Video, HBO Max, Hulu, Apple TV, Paramount+, Peacock, discovery+, Tubi, The Roku Channel y Pluto TV. Gratis y sin cuenta.
 
