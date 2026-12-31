@@ -23,7 +23,7 @@ You need a computer with Google Chrome. It does not work on phones or TVs.
 
 **That is all. It is free, with no account and no bank card.** You can stop reading here.
 
-**Works on:** YouTube, Netflix, Disney+, Prime Video, HBO Max, Hulu, Apple TV, Paramount+, Peacock, discovery+, Tubi, The Roku Channel and Pluto TV. If a site needs a subscription, you use your own.
+**Works on:** YouTube, Netflix, Disney+, Prime Video, HBO Max, Hulu, Apple TV, Paramount+, Peacock, discovery+, Tubi, The Roku Channel, Pluto TV, and videos with captions on LinkedIn and X. If a site needs a subscription, you use your own.
 
 ### Is it safe?
 
@@ -96,7 +96,7 @@ If you choose ElevenLabs for both Read aloud and Transcribe, one key is enough. 
 
 **到这里就够了：免费，不用注册，不用银行卡。** 后面的不看也行。
 
-**支持的网站**：YouTube、Netflix、Disney+、Prime Video、HBO Max、Hulu、Apple TV、Paramount+、Peacock、discovery+、Tubi、The Roku Channel 和 Pluto TV。需要会员的网站，用你自己的会员。
+**支持的网站**：YouTube、Netflix、Disney+、Prime Video、HBO Max、Hulu、Apple TV、Paramount+、Peacock、discovery+、Tubi、The Roku Channel、Pluto TV，以及 LinkedIn 和 X 上带字幕的视频。需要会员的网站，用你自己的会员。
 
 ### 安全吗？
 
@@ -168,7 +168,7 @@ Necesitas una computadora con Google Chrome. No funciona en teléfonos ni en tel
 
 **Eso es todo. Es gratis, sin cuenta y sin tarjeta.** No hace falta que sigas leyendo.
 
-**Funciona en:** YouTube, Netflix, Disney+, Prime Video, HBO Max, Hulu, Apple TV, Paramount+, Peacock, discovery+, Tubi, The Roku Channel y Pluto TV. Si un sitio pide suscripción, usas la tuya.
+**Funciona en:** YouTube, Netflix, Disney+, Prime Video, HBO Max, Hulu, Apple TV, Paramount+, Peacock, discovery+, Tubi, The Roku Channel, Pluto TV, y los videos con subtítulos de LinkedIn y X. Si un sitio pide suscripción, usas la tuya.
 
 ### ¿Es seguro?
 
