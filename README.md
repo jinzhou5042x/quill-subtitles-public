@@ -32,7 +32,7 @@ You need a computer with Google Chrome.
 
 **That is all.** Everything below is for when you want to know more.
 
-### What you can do with Quill Subtitles
+### Video translation: what you can do with Quill Subtitles
 
 | You want to... | How |
 | --- | --- |
@@ -167,8 +167,8 @@ The free translator needs Chrome 138 or later.
 #### How do I get two subtitles at once on Netflix?
 Netflix shows one language at a time. Add Quill Subtitles to Chrome, choose your language and play the film with English subtitles on. Both lines appear. It is the same on Disney+, HBO Max, Prime Video and Hulu.
 
-#### Is there a free Chrome extension for bilingual subtitles?
-Yes. Quill Subtitles is free, translation included, without an account. The free translator covers 37 languages.
+#### Is there a free Chrome extension for bilingual captions?
+Yes. Quill Subtitles shows bilingual captions, also called dual subtitles, and is free, translation included, without an account. The free translator covers 37 languages.
 
 #### How can I watch a film that has no subtitles in my language?
 If it has English subtitles, Quill Subtitles translates them while you watch.
@@ -236,7 +236,7 @@ No. Quill Subtitles works only in Chrome on a computer.
 
 **到这里就够了。** 下面的内容，想多了解时再看。
 
-### 用 Quill Subtitles 能做什么
+### 视频翻译：用 Quill Subtitles 能做什么
 
 | 你想…… | 怎么做 |
 | --- | --- |
@@ -440,7 +440,7 @@ Necesitas una computadora con Google Chrome.
 
 **Eso es todo.** Lo demás es para cuando quieras saber más.
 
-### Qué puedes hacer con Quill Subtitles
+### Traducción de videos: qué puedes hacer con Quill Subtitles
 
 | Quieres... | Cómo |
 | --- | --- |
