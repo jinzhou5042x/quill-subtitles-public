@@ -2,11 +2,11 @@
 
 **Official website: [quillsubtitles.com](https://quillsubtitles.com/)**, in [English](https://quillsubtitles.com/) · [中文](https://quillsubtitles.com/zh/) · [हिन्दी](https://quillsubtitles.com/hi/) · [Español](https://quillsubtitles.com/es/) · [العربية](https://quillsubtitles.com/ar/) · [Français](https://quillsubtitles.com/fr/) · [বাংলা](https://quillsubtitles.com/bn/) · [Português](https://quillsubtitles.com/pt/) · [Русский](https://quillsubtitles.com/ru/) · [Indonesia](https://quillsubtitles.com/id/)
 
-**Quill Subtitles is a free Chrome extension, a small addition to your browser, that shows dual subtitles: your own language above the original.** For series, films, anime and YouTube videos that have no subtitles in your language, or when you want to read both. It works on Netflix, YouTube, Disney+, Prime Video, HBO Max and 68 other sites.
+**Quill Subtitles is a free Chrome extension, a small addition to your browser. It adds subtitles in your language to videos that do not have them, above the original ones: dual subtitles.** You have English subtitles but would rather read your own language? You are learning a language and want to see both? Then it is for you. There are no films here: you watch where you always do, on Netflix, YouTube, Disney+, Prime Video, HBO Max and 68 other sites.
 
 ### [➜ Add Quill Subtitles to Chrome, free](https://chromewebstore.google.com/detail/bpfhbkkdmommobklkndkfagejfpbnjno)
 
-**This blue link is the download.** It opens the Chrome Web Store; no account, no card, no ads. The green **Code** button and the files above are not needed: this page is for facts, questions and reports.
+**This blue link is the download.** It opens the Chrome Web Store; no account, no card, no ads. You do not need the green **Code** button: the source code is not here, for Quill Subtitles is free but not open source. This page is for facts, questions and reports.
 
 For Google Chrome on a computer. Chrome on a phone or tablet cannot add extensions. Version 1.60.0, 31 December 2026.
 
@@ -16,39 +16,37 @@ The upper line is added by Quill Subtitles, the lower one is the film's own. Bes
 
 ## How to start
 
-You need a computer with **Google Chrome**, the browser with the red, yellow, green and blue round icon. You use another one? [Get Chrome](https://www.google.com/chrome/) first, it is free.
+You need a computer with **Google Chrome**. That is a program for opening websites, with a round red, yellow, green and blue icon; the Google search page is not the same. No such icon? [Get Chrome](https://www.google.com/chrome/), it is free and takes nothing away from the browser you have. Then open quillsubtitles.com in it.
 
-1. **[Open the Chrome Web Store](https://chromewebstore.google.com/detail/bpfhbkkdmommobklkndkfagejfpbnjno)**, click **Add to Chrome**, then **Add extension**.
+1. **[Open the Chrome Web Store](https://chromewebstore.google.com/detail/bpfhbkkdmommobklkndkfagejfpbnjno)** and click **Add to Chrome**. Chrome asks whether you are sure; that is normal, the reason is below. Click **Add extension**.
 2. A page opens by itself. **Choose your language** and click **Try it on a video**.
-3. **Play a video and turn on its own subtitles** (often a **CC** button at the bottom of the picture). Your language appears above them. The first time this can take a minute or two.
+3. **Play a video and turn on the subtitles it already has,** usually the English ones (often a **CC** button at the bottom of the picture). Quill Subtitles reads them and writes your language above. The first time this can take a minute or two.
 
-**Chrome shows a warning. Why?** Chrome says that the extension can read and change data on a number of sites. Those are the video sites it knows, [listed here](https://quillsubtitles.com/#sites); your bank and your email are not among them. It reads the subtitles there, and what it changes is the extra line on the picture.
+**Why does Chrome ask?** The extension may read and change data on 73 sites, [all listed on the website](https://quillsubtitles.com/#sites). Your bank and your email are not among them. Facebook, X, Reddit and LinkedIn are, because people watch videos there: it looks only for the videos and their subtitles, not for your posts or messages. What it changes is the picture: one line more.
 
-**Are the video's subtitles not in English?** Then say so once: click the **puzzle piece** at the top right of Chrome, then **Quill Subtitles**. A small window opens. Under **From**, choose the language of the subtitles. For Korean or Japanese voices with English subtitles you change nothing.
+**Which language are the video's subtitles in?** English: you change nothing, whatever the voices speak. Another one: click the **puzzle piece** at the top right of Chrome, then **Quill Subtitles**. A small window opens. Under **From**, choose that language. It stays until you change it.
 
-**That is all, and it costs nothing.** The free translation is simple. It helps with everyday lines, but often gets jokes, slang and long sentences wrong; the original stays right below it. If you ever want more, there are [better translators](https://quillsubtitles.com/#translators) from about a cent an episode.
+**That is all, and it costs nothing.** The free translation is rough: short, simple lines are often fine, many others are wrong. It helps you read the original, which stays right below it. For a good translation there are [better translators](https://quillsubtitles.com/#translators), from about a cent an episode. That is up to you: nothing is ever charged by itself.
 
 ## What others charge for is free here
 
-**Why is it free?** Chrome does the translating on your own computer, so we need no server for it. There is no paid plan and no login, we show no ads and sell no data. The prices on the right are not ours: they are what other extensions charge.
+**Quill Subtitles has no paid plan and no login.** Chrome does the translating on your own computer, so we need no server for it. We show no ads and sell no data. The prices in this table are not ours: they are what other extensions charge for the same thing.
 
-| What you want | In Quill Subtitles | What others charge |
+| What you want | In Quill Subtitles | Other extensions |
 | --- | --- | --- |
-| **Your language on Netflix, where Netflix does not have it** | **Free,** with Chrome's translator, on Netflix and 72 other sites | Language Reactor: Pro, $5.95 a month |
-| **Two languages on more than YouTube and Netflix** | **Free,** on all 73 sites | eJOY: paid plans |
-| **Subtitles to download** | **Free,** as .txt, .srt, .vtt or .ass | Immersive Translate: Pro, from $6.99 a month, for YouTube |
-| **Subtitles made from the sound** | **Free,** with an AI model on your own computer, for live video too | Immersive Translate: Pro, 1,000 minutes a month. Trancy: Premium, only YouTube, 40 videos a day. Language Reactor: Pro, only Netflix |
+| **Your language on Netflix, where Netflix does not have it** | **Free,** with Chrome's translator, on Netflix and 72 other sites | Language Reactor charges $5.95 a month for it |
+| **Two languages on more than YouTube and Netflix** | **Free,** on all 73 sites | eJOY wants a paid plan for it |
+| **Subtitles to download** | **Free,** as .txt, .srt, .vtt or .ass | Immersive Translate charges from $6.99 a month for it, on YouTube |
+| **Subtitles made from the sound** | **Free,** live video too. Needs an AI model on your computer: a good graphics card and a few gigabytes to download | Only in the paid plans of Immersive Translate (1,000 minutes a month), Trancy (YouTube, 40 videos a day) and Language Reactor (Netflix) |
 
-**You need no AI model to begin.** Chrome's own translator is there from the start and costs nothing. An AI model on your computer is for later: free, but it wants a good graphics card and a download of a few gigabytes.
-
-**What is free today stays free.** One day we may add extra features for people who log in. The features that are free now will not be cut back. What the others charge is from their own pages, read on 31 December 2026.
+**What is free today stays free.** Everything you can use now goes on working without a login and without paying. If one day there are extra features for people who log in, they come on top. The prices of the others are from their own pages, read on 31 December 2026.
 
 ## Is it safe?
 
 - **We never charge you, and we never ask for a card.** You could only ever pay another company, if you open an account there yourself and enter its key in the settings.
 - **It does not read your passwords, payment details or browsing history.** On the video sites it knows, it reads the subtitles and the title. On any other page it does nothing until you click its icon there.
 - **No server of ours is in between.** With Chrome's translator, subtitles are translated on your computer. With another one, they go straight to the company you chose.
-- **It is not open source, but you can check it.** An extension is plain files on your computer: after installing, you can read its code there, and Chrome's developer tools show what it sends. What it reads, saves and sends is also in the [privacy policy](https://quillsubtitles.com/privacy/).
+- **It is not open source, but you can check it.** An extension is plain files on your computer: after installing, open `chrome://version`, go to the folder named there as Profile Path, then **Extensions**, then `bpfhbkkdmommobklkndkfagejfpbnjno`. Nothing in it is scrambled, and Chrome's developer tools show what it sends. What it reads, saves and sends is also in the [privacy policy](https://quillsubtitles.com/privacy/).
 - **To remove it:** right-click **Quill Subtitles** under the puzzle piece, then **Remove from Chrome**.
 
 ## Why we make it
@@ -91,7 +89,7 @@ What the others offer is from their own pages, read on 31 December 2026. "Not me
 ## What it does not do
 
 - **There is no word book.** You cannot look up a word with a click, or save words to learn later.
-- **The free translation is simple.** It helps with everyday lines, but often gets jokes, slang and long sentences wrong: 31 of 100 in our own test, where the best AI models come close to 90. We gave 30 translators the same lines from TV series, translated into Chinese; in your language the scores may differ.
+- **The free translation is rough.** In our own test, into Chinese, about six lines in ten had a serious mistake. It scored 31 of 100, the best AI models close to 90; that is why the window says "Quality 31 of 100". Use it beside the original, not instead of it. All 30 translators got the same lines from TV series; in your language the scores may differ.
 - It is for Google Chrome 138 or later on a computer, not for Firefox, Safari, phones or TVs.
 - Translate needs subtitles in the language you choose. For a video without them there is Transcribe: it finds out by itself which of 54 languages it hears.
 
