@@ -26,7 +26,7 @@ You need a computer with **Google Chrome**. That is a program for opening websit
 
 **Which language are the video's subtitles in?** English: you change nothing, whatever the voices speak. Another one: click the **puzzle piece** at the top right of Chrome, then **Quill Subtitles**. A small window opens. Under **From**, choose that language. It stays until you change it.
 
-**That is all, and it costs nothing.** The free translation is rough: short, simple lines are often fine, many others are wrong. It helps you read the original, which stays right below it. For a good translation there are [better translators](https://quillsubtitles.com/#translators), from about a cent an episode. That is up to you: nothing is ever charged by itself.
+**That is all, and it costs nothing.** The free translation is rough. We tested it into Chinese only: about six lines in ten had a serious mistake. How it does in your language, a few minutes of a film will show you. It suits you if you understand some of the original, which stays right below. If you do not, take one of the [better translators](https://quillsubtitles.com/#translators), from about a cent an episode, paid to that company. Nothing is ever charged by itself.
 
 ## What others charge for is free here
 
