@@ -62,7 +62,7 @@ What the others offer is from their own pages, read on 31 December 2026. "Not me
 
 ## Questions and ideas
 
-[Open an issue](https://github.com/jinzhou5042x/quill-subtitles-public/issues), in any language. In the extension, **Report an issue** copies the technical details for you. Never post an API key. Common questions are answered [on the website](https://quillsubtitles.com/questions/), and the [terms and privacy policy](https://quillsubtitles.com/privacy/) are there too. The extension's code is not published here.
+Write to [support@quillsubtitles.com](mailto:support@quillsubtitles.com) or [open an issue](https://github.com/jinzhou5042x/quill-subtitles-public/issues), in any language. In the extension, **Report an issue** copies the technical details for you. Never post an API key. Common questions are answered [on the website](https://quillsubtitles.com/questions/), and the [terms and privacy policy](https://quillsubtitles.com/privacy/) are there too. The extension's code is not published here.
 
 ## What is new
 
