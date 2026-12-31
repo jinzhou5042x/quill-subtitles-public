@@ -1,10 +1,12 @@
 # Quill Subtitles
 
+**Official website: [quillsubtitles.com](https://quillsubtitles.com/)**
+
 **Quill Subtitles is a free Chrome extension that shows dual subtitles: your own language above the original, on the video.** It is a subtitle translator for Netflix, YouTube, Disney+, Prime Video, HBO Max, Hulu, Apple TV and more than 60 other sites. There is no login.
 
 ### [➜ Add Quill Subtitles to Chrome, free](https://chromewebstore.google.com/detail/bpfhbkkdmommobklkndkfagejfpbnjno)
 
-Version 1.60.0, 31 December 2026 · Website: [English](https://quillsubtitles.com/) · [中文](https://quillsubtitles.com/zh/) · [हिन्दी](https://quillsubtitles.com/hi/) · [Español](https://quillsubtitles.com/es/) · [العربية](https://quillsubtitles.com/ar/) · [Français](https://quillsubtitles.com/fr/) · [বাংলা](https://quillsubtitles.com/bn/) · [Português](https://quillsubtitles.com/pt/) · [Русский](https://quillsubtitles.com/ru/) · [Indonesia](https://quillsubtitles.com/id/)
+Version 1.60.0, 31 December 2026 · Website in ten languages: [English](https://quillsubtitles.com/) · [中文](https://quillsubtitles.com/zh/) · [हिन्दी](https://quillsubtitles.com/hi/) · [Español](https://quillsubtitles.com/es/) · [العربية](https://quillsubtitles.com/ar/) · [Français](https://quillsubtitles.com/fr/) · [বাংলা](https://quillsubtitles.com/bn/) · [Português](https://quillsubtitles.com/pt/) · [Русский](https://quillsubtitles.com/ru/) · [Indonesia](https://quillsubtitles.com/id/)
 
 <img src="pictures/film-es.png" width="560" alt="A film with dual subtitles by Quill Subtitles: Spanish on top, English underneath"> <img src="pictures/popup-es.png" width="220" alt="The window of Quill Subtitles, with its switches and sliders">
 
