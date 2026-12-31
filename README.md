@@ -49,7 +49,7 @@ Your key is encrypted on your computer and sent only to that company. [Terms & p
 - **Read aloud（朗读）**：跟着画面把译文念出来，像配音一样（用自己的 key）。
 - **Transcribe（听写）**：没有字幕的球赛、新闻和直播，边说边写成文字并翻译（用自己的 key，或在自己电脑上免费运行）。
 
-**没申请过 key？**在设置里打开想用的服务，点 **Copy the prompt**，粘贴给任意一个 AI 聊天工具，它会一步步带你做。
+**没申请过 key**？在设置里打开想用的服务，点 **Copy the prompt**，粘贴给任意一个 AI 聊天工具，它会一步步带你做。
 
 ### 用 key 要花多少钱？
 
@@ -59,9 +59,9 @@ key 加密保存在你的电脑上，只发给那家公司。[条款与隐私](h
 
 ### 遇到问题？
 
-- **没有字幕：**视频本身要有英文字幕。在播放器里打开一次英文字幕，再刷新页面。
-- **翻译停了：**点工具栏里的 Quill Subtitles，它会告诉你原因和怎么办。
-- **Bilibili 和爱奇艺的中文视频：**在 **Settings → Sites** 里打开。
+- **没有字幕**：视频本身要有英文字幕。在播放器里打开一次英文字幕，再刷新页面。
+- **翻译停了**：点工具栏里的 Quill Subtitles，它会告诉你原因和怎么办。
+- **Bilibili 和爱奇艺的中文视频**：在 **Settings → Sites** 里打开。
 - **其他问题：**[告诉我们](https://github.com/jinzhou5042x/quill-subtitles-public/issues)。
 
 ## Español
