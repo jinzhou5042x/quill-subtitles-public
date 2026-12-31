@@ -4,7 +4,7 @@
 
 ### [➜ Add Quill Subtitles to Chrome, free](https://chromewebstore.google.com/detail/bpfhbkkdmommobklkndkfagejfpbnjno)
 
-Version 1.59.17, 31 December 2026 · Website: [English](https://quillsubtitles.com/) · [中文](https://quillsubtitles.com/zh/) · [हिन्दी](https://quillsubtitles.com/hi/) · [Español](https://quillsubtitles.com/es/) · [العربية](https://quillsubtitles.com/ar/) · [Français](https://quillsubtitles.com/fr/) · [বাংলা](https://quillsubtitles.com/bn/) · [Português](https://quillsubtitles.com/pt/) · [Русский](https://quillsubtitles.com/ru/) · [Indonesia](https://quillsubtitles.com/id/)
+Version 1.59.18, 31 December 2026 · Website: [English](https://quillsubtitles.com/) · [中文](https://quillsubtitles.com/zh/) · [हिन्दी](https://quillsubtitles.com/hi/) · [Español](https://quillsubtitles.com/es/) · [العربية](https://quillsubtitles.com/ar/) · [Français](https://quillsubtitles.com/fr/) · [বাংলা](https://quillsubtitles.com/bn/) · [Português](https://quillsubtitles.com/pt/) · [Русский](https://quillsubtitles.com/ru/) · [Indonesia](https://quillsubtitles.com/id/)
 
 <img src="pictures/film-es.png" width="560" alt="A film with dual subtitles by Quill Subtitles: Spanish on top, English underneath"> <img src="pictures/popup-es.png" width="220" alt="The window of Quill Subtitles, with its switches and sliders">
 
@@ -23,52 +23,43 @@ There are good tools for studying a language with video, with dictionaries, word
 
 | | |
 | --- | --- |
-| **Free, no login** | No account, no daily limit, no paid plan |
+| **Free, no login** | No account, no daily limit, no paid plan. One day we may add extra features for people who log in. The features that are free today will not be cut back. |
 | **For beginners** | Choose a language and press play. If something stops, it says why and shows the button that fixes it |
 | **Calm design** | Two lines on the picture and one small window |
 | **Data in sight** | Quality score and price per episode for each AI model; how much of the film is translated |
-| **Many sites** | 73, among them Netflix, YouTube, Disney+, Prime Video, HBO Max, Hulu, Apple TV, Udemy, TED and LinkedIn, and most other pages with a video after one click. [All sites](https://quillsubtitles.com/sites/) |
+| **Many sites** | 73, among them Netflix, YouTube, Disney+, Prime Video, HBO Max, Hulu, Apple TV, Udemy, TED and LinkedIn, and most other pages with a video after one click. [All sites](https://quillsubtitles.com/#sites) |
 | **Many languages** | From English into 55; 37 of them with Chrome's free translator |
-| **Your choice of translator** | Chrome's own; OpenAI, Claude, Gemini, DeepSeek, Qwen, Kimi, OpenRouter, Google Cloud, DeepL, Azure and others with your own API key (BYOK). [Quality and prices](https://quillsubtitles.com/translators/) |
+| **Your choice of translator** | Chrome's own; OpenAI, Claude, Gemini, DeepSeek, Qwen, Kimi, OpenRouter, Google Cloud, DeepL, Azure and others with your own API key (BYOK). [Quality and prices](https://quillsubtitles.com/#translators) |
 | **AI on your own computer** | Open models with Ollama, free; subtitles do not leave the computer |
 | **Translation with context** | AI models read the lines before and after each one |
 | **Read aloud** | Speaks the translation along with the film: for listening while you do something else. Needs a paid key |
 | **Transcribe** | Writes down and translates what is said in a tab, live streams too, on almost any site (copy-protected streams may stay silent). Paid key or a free model on your computer |
+| **Download subtitles** | The original, with or without the translation, as .txt, .srt, .vtt or .ass |
 | **Set up your way** | Font, size, colors, ten backgrounds, position, video speed, keys for repeating a line |
 
 ## Compared with Immersive Translate, Language Reactor and Trancy
 
-What the others offer is from their own pages, read on 31 December 2026. "Not mentioned" means we did not find it there. [The full comparison](https://quillsubtitles.com/compare/)
+What the others offer is from their own pages, read on 31 December 2026. "Not mentioned" means we did not find it there. [The table with the ten most used extensions](https://quillsubtitles.com/#compare) is on the website.
 
 | | Quill Subtitles | Immersive Translate | Language Reactor | Trancy |
 | --- | --- | --- | --- | --- |
 | **Made for** | Watching with two languages | Translating web pages, PDF and video | Learning with video | Learning with video and web pages |
 | **Price** | Free, no paid plan | Free; Pro from $6.99 a month | Free; Pro $5.95 a month | Free; Premium $2.27 a month, paid by the year |
-| **Video sites** | 73, and most other pages with a video | More than 100, by its own count | Netflix and YouTube | YouTube, Netflix, HBO, Disney+, TED and more |
+| **Video sites** | 73 sites it knows by name, and most other pages with a video. Transcribe: almost any site with sound | More than 100, by its own count | Netflix and YouTube | YouTube, Netflix, HBO, Disney+, TED and more |
 | **Free AI on your own computer** | Yes | Yes | Not mentioned | Not mentioned |
 | **Reads the translation aloud with the video** | Yes, with a paid key | Not mentioned | Not mentioned | Not mentioned |
 | **Quality score and price of each AI model** | Yes | Not mentioned | Not mentioned | Not mentioned |
 | **Look up and save words** | No | Looks words up | Yes, its main strength | Yes |
-| **Web pages and PDF** | No | Yes, its main strength | Web pages and books | Yes |
+| **Web pages and PDF** | No. Quill Subtitles is made and tuned for video subtitles only | Yes, its main strength | Web pages and books | Yes |
 
 **Take another one if** you want to save words and practice them (Language Reactor, Trancy), or to translate web pages and PDF files (Immersive Translate).
 
 ## What it does not do
 
 - **There is no word book.** You cannot look up a word with a click, or save words to learn later.
-- It exports subtitles as .txt, not as .srt, .vtt or .ass.
 - It is for Google Chrome 138 or later on a computer, not for Firefox, Safari, phones or TVs.
-- Translate works from English subtitles (Chinese ones on Bilibili and iQIYI). Where there are none, Transcribe can listen.
+- Translate starts from the English subtitles of a video (Chinese ones on Bilibili and iQIYI). For a video in another language, or without subtitles, there is Transcribe: it finds out by itself which of 54 languages it hears.
 
 ## Questions and ideas
 
-Write to [support@quillsubtitles.com](mailto:support@quillsubtitles.com) or [open an issue](https://github.com/jinzhou5042x/quill-subtitles-public/issues), in any language. In the extension, **Report an issue** copies the technical details for you. Never post an API key. Common questions are answered [on the website](https://quillsubtitles.com/questions/), and the [terms and privacy policy](https://quillsubtitles.com/privacy/) are there too. The extension's code is not published here.
-
-## What is new
-
-| Version | Changes |
-| --- | --- |
-| **1.59** | Guide in ten languages; choose if names of people and places are translated; Transcribe finds the spoken language by itself; turn a site on or off with one click |
-| **1.58** | 42 more sites; sites already in your language are left out by themselves |
-| **1.56** | Any page with a video, with one click on the icon |
-| **1.54** | LinkedIn and X |
+Write to [support@quillsubtitles.com](mailto:support@quillsubtitles.com) or [open an issue](https://github.com/jinzhou5042x/quill-subtitles-public/issues), in any language. In the extension, **Report an issue** copies the technical details for you. Never post an API key. Common questions are answered [on the website](https://quillsubtitles.com/#questions), and the [terms and privacy policy](https://quillsubtitles.com/privacy/) are there too. The extension's code is not published here.
