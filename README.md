@@ -8,6 +8,20 @@ Version 1.60.0, 31 December 2026 · Website: [English](https://quillsubtitles.co
 
 <img src="pictures/film-es.png" width="560" alt="A film with dual subtitles by Quill Subtitles: Spanish on top, English underneath"> <img src="pictures/popup-es.png" width="220" alt="The window of Quill Subtitles, with its switches and sliders">
 
+## What others charge for is free here
+
+Some of the most used subtitle extensions keep these for their paid plans. Quill Subtitles has no paid plan and no login. And sound becomes subtitles in almost any tab, not only on YouTube or Netflix.
+
+| What you want | Elsewhere | In Quill Subtitles |
+| --- | --- | --- |
+| **A translation where Netflix has no subtitles in your language** | Language Reactor: Pro, $5.95 a month | **Free,** with Chrome's translator, on Netflix and 72 other sites |
+| **Two languages on more than YouTube and Netflix** | eJOY: paid plans | **Free,** on all 73 sites |
+| **Subtitles to download** | Immersive Translate: Pro, from $6.99 a month, for YouTube | **Free,** as .txt, .srt, .vtt or .ass |
+| **Subtitles made from the sound** | Immersive Translate: Pro, 1,000 minutes a month. Trancy: Premium, only YouTube, 40 videos a day. Language Reactor: Pro, only Netflix | **Free** with an AI model on your computer, live video too, and no limit from us. Or with your own key: about $0.22 an hour, paid to the speech service |
+| **Stronger AI models** | Immersive Translate: Pro, or your own key. Trancy: Premium + Advanced AI, $5.72 a month. Their plans have a monthly quota | **Free** with an AI model on your computer. Or with your own key at the company's price, from a cent an episode, and no quota from us |
+
+**What is free today stays free.** One day we may add extra features for people who log in. The features that are free now will not be cut back. What the others charge is from their own pages, read on 31 December 2026.
+
 ## Why we make it
 
 Most of the world watches films and series that were made in someone else's language. Often there are no subtitles in your own, or they are poor, and you can only ever show one language at a time.
@@ -33,7 +47,7 @@ There are good tools for studying a language with video, with dictionaries, word
 | | |
 | --- | --- |
 | **Set it once. Watch anything.** | Subtitles come on by themselves, translated into your language, on every supported site. No more digging through subtitle settings for every video. |
-| **Free, no login** | No account, no daily limit, no paid plan. One day we may add extra features for people who log in. The features that are free today will not be cut back. |
+| **Free, no login** | No account, no daily limit, no paid plan. |
 | **For beginners** | Choose a language and press play. If something stops, it says why and shows the button that fixes it |
 | **Light and quiet** | Two lines on the picture: no side panel, no boxes, no buttons over the page. One small window opens when you click the icon |
 | **Data in sight** | Quality score and price per episode for each AI model; how much of the film is translated |
@@ -55,7 +69,7 @@ What the others offer is from their own pages, read on 31 December 2026. "Not me
 | | Quill Subtitles | Immersive Translate | Language Reactor | eJOY | Trancy |
 | --- | --- | --- | --- | --- | --- |
 | **Made for** | Watching with two languages | Translating web pages, PDF and video | Learning a language with video | Learning English with video, web pages and PDF | Learning a language with video and web pages |
-| **Price** | Free, no paid plan | Free; Pro from $6.99 a month | Free; Pro $5.95 a month | Free; three paid plans | Free; Premium $2.27 a month, paid by the year |
+| **Price** | Free, no paid plan | Free; Pro from $6.99 a month | Free; Pro $5.95 a month | Free for YouTube and Netflix; three paid plans | Free; Premium $2.27 a month, paid by the year |
 | **Video sites** | 73 sites it knows by name, and most other pages with a video. Transcribe: almost any site with sound | More than 100, by its own count | Netflix and YouTube | YouTube, Netflix, Coursera, Udemy, LinkedIn, MasterClass and more | YouTube, Netflix, HBO, Disney+, TED, Coursera, Udemy and more |
 | **Free AI on your own computer** | Yes, with Ollama | Yes, with Ollama | Not mentioned | Not mentioned | Not mentioned |
 | **Quality score and price of each AI model** | Yes, measured by us | Not mentioned | Not mentioned | Not mentioned | Not mentioned |
