@@ -7,34 +7,71 @@
 
 <a id="en"></a>
 
-Your language above the English subtitles, on YouTube, Netflix, Disney+, Prime Video, HBO Max, Hulu, Apple TV, Paramount+, Peacock, discovery+, Tubi, The Roku Channel and Pluto TV. Free, no account.
+**Watch English films, series and YouTube with your own language on the picture.** Quill Subtitles is a free add-on for the Chrome browser. It takes the English subtitles of the video, translates them, and shows both together:
 
-1. [Add it to Chrome](https://chromewebstore.google.com/detail/bpfhbkkdmommobklkndkfagejfpbnjno) on a computer.
-2. Choose your language.
-3. Play a video with English subtitles.
+<img src="pictures/film-es.png" width="640" alt="A film with two subtitle lines: Spanish on top, English underneath">
 
-### Want more?
+This picture shows Spanish. You can choose from 55 languages: Tiếng Việt, 中文, 日本語, 한국어, Português, Français, Deutsch, Русский, العربية, हिन्दी and more.
 
-Click Quill Subtitles in Chrome's toolbar.
+### Start in 3 steps
 
-- **Translate**: Chrome translates for free. For more natural lines, choose an AI model (your own key), or an open model on your own computer (free).
-- **Read aloud**: hear the translation in time with the film, like a dub (your own key).
-- **Transcribe**: live sports, news and streams without subtitles, written down and translated as they are said (your own key, or free on your own computer).
+You need a computer with Google Chrome. It does not work on phones or TVs.
 
-**Never made a key?** In Settings, open the service, click **Copy the prompt** and paste it into any AI chat. It guides you step by step.
+1. **[Open the Chrome Web Store](https://chromewebstore.google.com/detail/bpfhbkkdmommobklkndkfagejfpbnjno)** and click **Add to Chrome**. Chrome asks if it may read the video sites: that is how it finds the subtitles. Click **Add extension**.
+2. A page opens. **Choose your language** there, then click **Try it on a video**.
+3. **Play a video and turn on its English subtitles** (often a **CC** or speech bubble button in the player). Your language appears above the English. The first time, Chrome may download your language for a minute or two; the video shows that it is getting ready.
 
-### What does a key cost?
+**That is all. It is free, with no account and no bank card.** You can stop reading here.
 
-You pay the company you choose; we add nothing. Settings shows about how much an episode costs before you start. Only about 3 minutes are translated ahead of you, lines you already have are not bought again, and a hidden tab buys nothing unless it is reading aloud. Set a budget with the company too.
+**Works on:** YouTube, Netflix, Disney+, Prime Video, HBO Max, Hulu, Apple TV, Paramount+, Peacock, discovery+, Tubi, The Roku Channel and Pluto TV. If a site needs a subscription, you use your own.
 
-Your key is encrypted on your computer and sent only to that company. [Terms & privacy](https://jinzhou5042x.github.io/quill-subtitles-public/)
+### Is it safe?
+
+- **It cannot charge you.** Nothing can cost money unless you open an account with another company and enter its key yourself.
+- **You get it from the Chrome Web Store**, Google's official shop for add-ons. We are not part of Google. It runs only inside Chrome, and starts by itself only on the video sites.
+- **Nothing is sent to us.** We have no server, no ads and no tracking. With the free translation, the subtitles stay on your computer.
+- **Easy to remove:** click the puzzle piece at the top right of Chrome, right-click **Quill Subtitles**, then **Remove from Chrome**.
+
+[Terms and privacy](https://jinzhou5042x.github.io/quill-subtitles-public/)
+
+### Change something
+
+Click the **puzzle piece** at the top right of Chrome, then **Quill Subtitles**. This small window opens:
+
+<img src="pictures/popup-es.png" width="300" alt="The window of Quill Subtitles, with its switches and sliders">
+
+| In the window | What it does |
+| --- | --- |
+| **Switch at the top** | Turns everything on or off |
+| **Gear** | Opens all settings |
+| **Translate** | Who translates, and into which language |
+| **Read aloud** | Speaks the translation |
+| **Transcribe** | Subtitles for live video |
+| **Size, Speed, Show** | Text size, video speed, both lines or only one |
+
+You can also drag the subtitles up or down on the picture.
+
+**Learning English?** While a video plays, press **S** to hear a line again, **A** for the line before, **D** for the next. In the settings, under **Subtitles**, you can hide the translation until you point at it.
+
+### Optional: want more?
+
+The free translation gets simple lines right, but is often clumsy with jokes and slang. That is why the window says "Quality 31 of 100". For the things below you pay another company for what you use. **You never pay us.**
+
+| I want... | Click in the small window | Costs about |
+| --- | --- | --- |
+| **A better translation** | **Get better ones**, then the model marked **Best value** | $0.14 an episode |
+| **To hear the translation** | **Set up** beside Read aloud, then the service marked **Recommended** | $0.30 to $1 an episode, depending on your language |
+| **Subtitles for live sports or news**, in your language, on any website | **Set up** beside Transcribe, then the service marked **Recommended**. Open the match and turn on **Transcribe** | $0.30 for 90 minutes |
+
+The company gives you a **key**: a long password that lets Quill Subtitles use your account there. **Copy the prompt**, on the same page, gives you a text to paste into an AI chat such as ChatGPT. The chat then guides you to the key, step by step. With some companies you must add a few dollars to your account first. Set a spending limit there too.
+
+If you choose ElevenLabs for both Read aloud and Transcribe, one key is enough. A better translation needs another key.
 
 ### Something wrong?
 
-- **No subtitles:** the video needs English subtitles. Turn them on in the player once and reload the page.
-- **It stopped:** click Quill Subtitles in the toolbar. It says why, and what to do.
-- **Chinese videos** on Bilibili and iQIYI: turn them on in **Settings → Sites**.
-- **Anything else:** [tell us](https://github.com/jinzhou5042x/quill-subtitles-public/issues).
+- **I see no subtitles.** Turn on the English subtitles in the video's own player, then reload the page. If the video has none, it cannot be translated.
+- **They stopped.** Open the small window. It says why and what to do.
+- **Something else.** [Write to us here](https://github.com/jinzhou5042x/quill-subtitles-public/issues). This website, GitHub, asks for a free account first.
 
 </details>
 
@@ -43,34 +80,70 @@ Your key is encrypted on your computer and sent only to that company. [Terms & p
 
 <a id="zh"></a>
 
-在英文字幕上方显示你的语言。支持 YouTube、Netflix、Disney+、Prime Video、HBO Max、Hulu、Apple TV、Paramount+、Peacock、discovery+、Tubi、The Roku Channel 和 Pluto TV。免费，不用注册。
+**看英文电影、剧集和 YouTube 时，画面上直接显示中文。** Quill Subtitles 是 Chrome 浏览器的免费插件。它读取视频的英文字幕，翻译好，然后两种语言一起显示：
 
-1. 在电脑上[把它加到 Chrome](https://chromewebstore.google.com/detail/bpfhbkkdmommobklkndkfagejfpbnjno)。
-2. 选你的语言。
-3. 播放有英文字幕的视频。
+<img src="pictures/film-zh.png" width="640" alt="电影画面上有两行字幕：上面中文，下面英文">
 
-### 还想要更多？
+除了中文，还有 50 多种语言可以选。
 
-点 Chrome 工具栏里的 Quill Subtitles。
+### 三步开始
 
-- **Translate（翻译）**：默认由 Chrome 免费翻译。想要更自然，可以换成 AI 模型（用自己的 key），或在自己电脑上跑的开源模型（免费）。
-- **Read aloud（朗读）**：跟着画面把译文念出来，像配音一样（用自己的 key）。
-- **Transcribe（听写）**：没有字幕的球赛、新闻和直播，边说边写成文字并翻译（用自己的 key，或在自己电脑上免费运行）。
+你需要一台电脑，装有 Google Chrome 浏览器（图标是红黄绿三色的圆圈，中间蓝色）。手机和电视上不能用。
 
-**没申请过 key**？在设置里打开想用的服务，点 **Copy the prompt**，粘贴给任意一个 AI 聊天工具，它会一步步带你做。
+1. **[打开 Chrome 应用商店](https://chromewebstore.google.com/detail/bpfhbkkdmommobklkndkfagejfpbnjno)**，点 **Add to Chrome（添加至 Chrome）**。Chrome 会问是否允许它读取视频网站，因为它要从那里取得字幕，点 **添加扩展程序** 就行。
+2. 会自动打开一个页面。**看一下语言对不对**，再点 **Try it on a video（找个视频试试）**。
+3. **播放视频，并打开它的英文字幕**（播放器上一般是 **CC** 或对话气泡按钮）。中文就会出现在英文上方。第一次用时，Chrome 可能要花一两分钟下载中文，画面上会提示正在准备。
 
-### 用 key 要花多少钱？
+**到这里就够了：免费，不用注册，不用银行卡。** 后面的不看也行。
 
-钱直接付给你选的公司，我们不加价。开始之前，设置里就写着一集大约多少钱。只提前翻译约 3 分钟，已经有的句子不会再买一次，看不见的标签页不花钱（正在朗读时除外）。也请在那家公司设好预算上限。
+**支持的网站**：YouTube、Netflix、Disney+、Prime Video、HBO Max、Hulu、Apple TV、Paramount+、Peacock、discovery+、Tubi、The Roku Channel 和 Pluto TV。需要会员的网站，用你自己的会员。
 
-key 加密保存在你的电脑上，只发给那家公司。[条款与隐私](https://jinzhou5042x.github.io/quill-subtitles-public/)
+### 安全吗？
+
+- **不会扣你的钱**：除非你自己去别的公司开账号，再把它的 key 填进来，否则一分钱都不会花。
+- **从 Chrome 应用商店安装**：那是 Google 官方的插件商店（我们不是 Google 的）。它只在 Chrome 里运行，也只在视频网站上自动启动。
+- **不会把任何东西发给我们**：我们没有服务器，没有广告，也不跟踪你。用免费翻译时，字幕不会离开你的电脑。
+- **随时可以删除**：点 Chrome 右上角的拼图图标，右键点 **Quill Subtitles**，选 **从 Chrome 中移除**。
+
+[条款与隐私（英文）](https://jinzhou5042x.github.io/quill-subtitles-public/)
+
+### 想改点什么？
+
+点 Chrome 右上角的**拼图图标**，再点 **Quill Subtitles**，会打开这个小窗口（按钮是英文的，下面有解释）：
+
+<img src="pictures/popup-zh.png" width="300" alt="Quill Subtitles 的小窗口，有开关和滑块">
+
+| 窗口里的 | 有什么用 |
+| --- | --- |
+| **最上面的开关** | 全部打开或关闭 |
+| **齿轮** | 打开全部设置 |
+| **Translate（翻译）** | 由谁翻译，翻译成哪种语言 |
+| **Read aloud（朗读）** | 把译文念给你听 |
+| **Transcribe（听写）** | 给直播加字幕 |
+| **Size、Speed、Show** | 字的大小、视频快慢、显示两行还是一行 |
+
+字幕也可以直接在画面上用鼠标上下拖动。
+
+**想学英语？** 播放时按 **S** 重听这一句，按 **A** 回到上一句，按 **D** 跳到下一句。在设置的 **Subtitles（字幕）** 里，还可以先把中文藏起来，鼠标指到才显示，用来练听力。
+
+### 可选：还想要更多？
+
+免费翻译能翻对简单的句子，但遇到笑话和俚语常常很生硬，所以窗口里写着 "Quality 31 of 100"（质量 31 分，满分 100）。下面这些要付费，用多少付多少，钱付给别的公司，**不用付给我们**。
+
+| 我想要 | 在小窗口里点 | 大约多少钱 |
+| --- | --- | --- |
+| **更好的翻译** | **Get better ones**，再选标着 **Best value（最划算）** 的模型 | 一集 0.14 美元 |
+| **听译文** | Read aloud 旁边的 **Set up**，再选标着 **Recommended（推荐）** 的服务 | 一集 0.3 美元左右 |
+| **给球赛、新闻直播加中文字幕**，任何网站都行 | Transcribe 旁边的 **Set up**，再选标着 **Recommended（推荐）** 的服务。然后打开直播，打开 **Transcribe** 开关 | 90 分钟 0.3 美元 |
+
+那家公司会给你一个 **key（密钥）**：一长串密码，有了它，Quill Subtitles 才能使用你在那里的账号。不会申请的话，在同一个页面点 **Copy the prompt（复制提示词）**，粘贴给 ChatGPT 之类的 AI 聊天工具，它会一步步带你做。有些公司要先充值几美元，能用哪些银行卡也由它们决定。也请在那里设一个花费上限。
 
 ### 遇到问题？
 
-- **没有字幕**：视频本身要有英文字幕。在播放器里打开一次英文字幕，再刷新页面。
-- **翻译停了**：点工具栏里的 Quill Subtitles，它会告诉你原因和怎么办。
-- **Bilibili 和爱奇艺的中文视频**：在 **Settings → Sites** 里打开。
-- **其他问题：**[告诉我们](https://github.com/jinzhou5042x/quill-subtitles-public/issues)。
+- **看不到字幕**：先在视频自己的播放器里打开英文字幕，再刷新页面。视频本身没有英文字幕，就没法翻译。
+- **字幕停了**：打开上面说的小窗口，它会告诉你原因和怎么办。
+- **Bilibili 和爱奇艺国际版的中文视频，想翻译成别的语言**：点小窗口里的齿轮，在 **Sites（网站）** 里打开它们。
+- **其他问题**：[在这里写给我们](https://github.com/jinzhou5042x/quill-subtitles-public/issues)，可以写中文。这个网站叫 GitHub，要先免费注册。
 
 </details>
 
@@ -79,33 +152,70 @@ key 加密保存在你的电脑上，只发给那家公司。[条款与隐私](h
 
 <a id="es"></a>
 
-Tu idioma encima de los subtítulos en inglés, en YouTube, Netflix, Disney+, Prime Video, HBO Max, Hulu, Apple TV, Paramount+, Peacock, discovery+, Tubi, The Roku Channel y Pluto TV. Gratis y sin cuenta.
+**Mira películas, series y YouTube en inglés con tu idioma en la imagen.** Quill Subtitles es una extensión gratuita para el navegador Chrome. Toma los subtítulos en inglés del video, los traduce y muestra los dos juntos:
 
-1. [Añádelo a Chrome](https://chromewebstore.google.com/detail/bpfhbkkdmommobklkndkfagejfpbnjno) en un ordenador.
-2. Elige tu idioma.
-3. Pon un video con subtítulos en inglés.
+<img src="pictures/film-es.png" width="640" alt="Una película con dos líneas de subtítulos: español arriba, inglés abajo">
 
-### ¿Quieres más?
+Además del español, hay más de 50 idiomas para elegir.
 
-Pulsa Quill Subtitles en la barra de Chrome.
+### Empieza en 3 pasos
 
-- **Translate**: Chrome traduce gratis. Para frases más naturales, elige un modelo de IA (con tu propia clave) o un modelo abierto en tu ordenador (gratis).
-- **Read aloud**: escucha la traducción al ritmo de la película, como un doblaje (con tu propia clave).
-- **Transcribe**: deportes, noticias y directos sin subtítulos, escritos y traducidos mientras se habla (con tu propia clave, o gratis en tu ordenador).
+Necesitas una computadora con Google Chrome. No funciona en teléfonos ni en televisiones.
 
-**¿Nunca has creado una clave?** En Settings, abre el servicio, pulsa **Copy the prompt** y pégalo en cualquier chat de IA. Te guía paso a paso.
+1. **[Abre la Chrome Web Store](https://chromewebstore.google.com/detail/bpfhbkkdmommobklkndkfagejfpbnjno)** y haz clic en **Add to Chrome (Agregar a Chrome)**. Chrome pregunta si puede leer los sitios de video: así encuentra los subtítulos. Haz clic en **Agregar extensión**.
+2. Se abre una página. **Revisa tu idioma** y haz clic en **Try it on a video (Pruébalo en un video)**.
+3. **Pon un video y activa sus subtítulos en inglés** (casi siempre con un botón **CC** o un globo de diálogo en el reproductor). Tu idioma aparece encima del inglés. La primera vez, Chrome puede tardar uno o dos minutos en descargar tu idioma; el video avisa que se está preparando.
 
-### ¿Cuánto cuesta usar una clave?
+**Eso es todo. Es gratis, sin cuenta y sin tarjeta.** No hace falta que sigas leyendo.
 
-Pagas a la empresa que elijas; nosotros no añadimos nada. Settings muestra cuánto cuesta más o menos un episodio antes de empezar. Solo se traducen unos 3 minutos por delante, las líneas que ya tienes no se vuelven a comprar y una pestaña oculta no gasta nada, salvo si está leyendo en voz alta. Pon también un límite de gasto en esa empresa.
+**Funciona en:** YouTube, Netflix, Disney+, Prime Video, HBO Max, Hulu, Apple TV, Paramount+, Peacock, discovery+, Tubi, The Roku Channel y Pluto TV. Si un sitio pide suscripción, usas la tuya.
 
-Tu clave se guarda cifrada en tu ordenador y solo se envía a esa empresa. [Términos y privacidad](https://jinzhou5042x.github.io/quill-subtitles-public/)
+### ¿Es seguro?
 
-### ¿Algo va mal?
+- **No te puede cobrar.** Nada cuesta dinero, a menos que tú abras una cuenta en otra empresa y escribas aquí su clave.
+- **Se instala desde la Chrome Web Store**, la tienda oficial de Google para extensiones. Nosotros no somos parte de Google. Solo funciona dentro de Chrome, y solo se activa por su cuenta en los sitios de video. No abre los archivos de tu computadora.
+- **No nos envía nada.** No tenemos servidores, ni anuncios, ni rastreo. Con la traducción gratuita, los subtítulos no salen de tu computadora.
+- **Se quita fácilmente:** haz clic en la pieza de rompecabezas, arriba a la derecha en Chrome, clic derecho en **Quill Subtitles** y luego **Quitar de Chrome**.
 
-- **No hay subtítulos:** el video necesita subtítulos en inglés. Actívalos una vez en el reproductor y recarga la página.
-- **Se ha parado:** pulsa Quill Subtitles en la barra. Dice por qué y qué hacer.
-- **Videos chinos** de Bilibili e iQIYI: actívalos en **Settings → Sites**.
-- **Otra cosa:** [cuéntanoslo](https://github.com/jinzhou5042x/quill-subtitles-public/issues).
+[Términos y privacidad (en inglés)](https://jinzhou5042x.github.io/quill-subtitles-public/)
+
+### Cambiar algo
+
+Haz clic en la **pieza de rompecabezas**, arriba a la derecha en Chrome, y luego en **Quill Subtitles**. Se abre esta ventana pequeña (los botones están en inglés; aquí se explican):
+
+<img src="pictures/popup-es.png" width="300" alt="La ventana de Quill Subtitles, con sus interruptores y controles">
+
+| En la ventana | Qué hace |
+| --- | --- |
+| **Interruptor de arriba** | Enciende o apaga todo |
+| **Engrane** | Abre toda la configuración |
+| **Translate (traducir)** | Quién traduce y a qué idioma |
+| **Read aloud (leer en voz alta)** | Dice la traducción en voz alta |
+| **Transcribe (transcribir)** | Subtítulos para video en vivo |
+| **Size, Speed, Show** | Tamaño del texto, velocidad del video, las dos líneas o solo una |
+
+También puedes arrastrar los subtítulos hacia arriba o abajo sobre la imagen.
+
+**¿Estás aprendiendo inglés?** Durante el video, presiona **S** para oír otra vez una línea, **A** para la anterior y **D** para la siguiente. En la configuración, en **Subtitles**, puedes ocultar la traducción hasta que pases el mouse por encima.
+
+### Opcional: ¿quieres más?
+
+La traducción gratuita acierta en las frases sencillas, pero suele ser torpe con los chistes y el lenguaje coloquial. Por eso la ventana dice "Quality 31 of 100" (calidad: 31 de 100). Lo de abajo se le paga a otra empresa, según lo que uses. **A nosotros nunca nos pagas.**
+
+| Quiero... | Haz clic en la ventana pequeña | Cuesta más o menos |
+| --- | --- | --- |
+| **Una traducción mejor** | **Get better ones** y luego el modelo marcado **Best value (el que más conviene)** | 0.14 dólares por episodio |
+| **Escuchar la traducción** | **Set up**, junto a Read aloud, y luego el servicio marcado **Recommended (recomendado)** | 1 dólar por episodio |
+| **Subtítulos para deportes o noticias en vivo**, en tu idioma y en cualquier sitio web | **Set up**, junto a Transcribe, y luego el servicio marcado **Recommended (recomendado)**. Abre el partido y enciende **Transcribe** | 0.30 dólares por 90 minutos |
+
+La empresa te da una **clave (key)**: una contraseña larga que permite a Quill Subtitles usar tu cuenta de allí. Con **Copy the prompt (copiar el texto)**, en la misma página, copias un texto para pegarlo en un chat de IA como ChatGPT. El chat te guía paso a paso hasta la clave. Algunas empresas piden pagar unos dólares por adelantado. Pon también un límite de gasto allí.
+
+Una sola clave de ElevenLabs sirve para Read aloud y Transcribe. La traducción mejor necesita otra clave.
+
+### ¿Algo no funciona?
+
+- **No veo subtítulos.** Activa los subtítulos en inglés en el reproductor del video y recarga la página. Si el video no los tiene, no se puede traducir.
+- **Se detuvieron.** Abre la ventana pequeña. Dice por qué y qué hacer.
+- **Otra cosa.** [Escríbenos aquí](https://github.com/jinzhou5042x/quill-subtitles-public/issues), en español si quieres. Este sitio, GitHub, pide primero una cuenta gratuita.
 
 </details>
