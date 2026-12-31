@@ -1,6 +1,6 @@
 # Quill Subtitles
 
-**[English](#en) | [中文](#zh) | [Español](#es)**
+**[English](#user-content-en) | [中文](#user-content-zh) | [Español](#user-content-es)**
 
 <details name="language" open>
 <summary><b>English</b></summary>
