@@ -23,7 +23,9 @@ You need a computer with Google Chrome. It does not work on phones or TVs.
 
 **That is all. It is free, with no account and no bank card.** You can stop reading here.
 
-**Works on:** YouTube, Netflix, Disney+, Prime Video, HBO Max, Hulu, Apple TV, Paramount+, Peacock, discovery+, Tubi, The Roku Channel, Pluto TV, and videos with captions on LinkedIn and X. If a site needs a subscription, you use your own.
+**Works on:** YouTube, Netflix, Disney+, Prime Video, HBO Max, Hulu, Apple TV, Paramount+, Peacock, discovery+, Tubi, The Roku Channel, Pluto TV, Khan Academy, Udemy, Skillshare, DataCamp, university recordings (Panopto, Kaltura, Echo360), and videos with captions on LinkedIn, X and Facebook. If a site needs a subscription, you use your own.
+
+**Another site?** Start the video there and click the Quill Subtitles icon once. If the video has English subtitles, yours appear.
 
 ### Is it safe?
 
@@ -96,7 +98,9 @@ If you choose ElevenLabs for both Read aloud and Transcribe, one key is enough. 
 
 **到这里就够了：免费，不用注册，不用银行卡。** 后面的不看也行。
 
-**支持的网站**：YouTube、Netflix、Disney+、Prime Video、HBO Max、Hulu、Apple TV、Paramount+、Peacock、discovery+、Tubi、The Roku Channel、Pluto TV，以及 LinkedIn 和 X 上带字幕的视频。需要会员的网站，用你自己的会员。
+**支持的网站**：YouTube、Netflix、Disney+、Prime Video、HBO Max、Hulu、Apple TV、Paramount+、Peacock、discovery+、Tubi、The Roku Channel、Pluto TV、可汗学院、Udemy、Skillshare、DataCamp、大学课程录像（Panopto、Kaltura、Echo360），以及 LinkedIn、X 和 Facebook 上带字幕的视频。需要会员的网站，用你自己的会员。
+
+**别的网站呢？** 在那里播放视频，点一下 Quill Subtitles 图标。只要视频有英文字幕，你的字幕就会出现。
 
 ### 安全吗？
 
@@ -168,7 +172,9 @@ Necesitas una computadora con Google Chrome. No funciona en teléfonos ni en tel
 
 **Eso es todo. Es gratis, sin cuenta y sin tarjeta.** No hace falta que sigas leyendo.
 
-**Funciona en:** YouTube, Netflix, Disney+, Prime Video, HBO Max, Hulu, Apple TV, Paramount+, Peacock, discovery+, Tubi, The Roku Channel, Pluto TV, y los videos con subtítulos de LinkedIn y X. Si un sitio pide suscripción, usas la tuya.
+**Funciona en:** YouTube, Netflix, Disney+, Prime Video, HBO Max, Hulu, Apple TV, Paramount+, Peacock, discovery+, Tubi, The Roku Channel, Pluto TV, Khan Academy, Udemy, Skillshare, DataCamp, grabaciones de universidades (Panopto, Kaltura, Echo360), y los videos con subtítulos de LinkedIn, X y Facebook. Si un sitio pide suscripción, usas la tuya.
+
+**¿Otro sitio?** Reproduce allí el video y haz clic una vez en el icono de Quill Subtitles. Si el video tiene subtítulos en inglés, aparecen los tuyos.
 
 ### ¿Es seguro?
 
