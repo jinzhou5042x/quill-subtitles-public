@@ -23,7 +23,7 @@ You need a computer with Google Chrome. It does not work on phones or TVs.
 
 **That is all. It is free, with no account and no bank card.** You can stop reading here.
 
-**Works on:** YouTube, Netflix, Disney+, Prime Video, HBO Max, Hulu, Apple TV, Paramount+, Peacock, discovery+, Tubi, The Roku Channel, Pluto TV, Khan Academy, Udemy, Skillshare, DataCamp, university recordings (Panopto, Kaltura, Echo360), and videos with captions on LinkedIn, X and Facebook. If a site needs a subscription, you use your own.
+**Works on:** YouTube, Netflix, Disney+, Prime Video, HBO Max, Hulu, Apple TV, Paramount+, Peacock, discovery+, Tubi, The Roku Channel, Pluto TV, Khan Academy, Udemy, Skillshare, DataCamp, TED, MIT OpenCourseWare, DeepLearning.AI, Apple Developer, Vimeo, BBC, CNN, Fox News, NBC News, Bloomberg, The Wall Street Journal, PBS, recordings of lectures and meetings (Panopto, Kaltura, Echo360, Zoom), and videos with captions on LinkedIn, X and Facebook. If a site needs a subscription, you use your own.
 
 **Another site?** Start the video there and click the Quill Subtitles icon once. If the video has English subtitles, yours appear.
 
@@ -98,7 +98,7 @@ If you choose ElevenLabs for both Read aloud and Transcribe, one key is enough. 
 
 **到这里就够了：免费，不用注册，不用银行卡。** 后面的不看也行。
 
-**支持的网站**：YouTube、Netflix、Disney+、Prime Video、HBO Max、Hulu、Apple TV、Paramount+、Peacock、discovery+、Tubi、The Roku Channel、Pluto TV、可汗学院、Udemy、Skillshare、DataCamp、大学课程录像（Panopto、Kaltura、Echo360），以及 LinkedIn、X 和 Facebook 上带字幕的视频。需要会员的网站，用你自己的会员。
+**支持的网站**：YouTube、Netflix、Disney+、Prime Video、HBO Max、Hulu、Apple TV、Paramount+、Peacock、discovery+、Tubi、The Roku Channel、Pluto TV、可汗学院、Udemy、Skillshare、DataCamp、TED、MIT 公开课、DeepLearning.AI、Apple 开发者视频、Vimeo、BBC、CNN、Fox News、NBC News、彭博社、华尔街日报、PBS、课程和会议录像（Panopto、Kaltura、Echo360、Zoom），以及 LinkedIn、X 和 Facebook 上带字幕的视频。需要会员的网站，用你自己的会员。
 
 **别的网站呢？** 在那里播放视频，点一下 Quill Subtitles 图标。只要视频有英文字幕，你的字幕就会出现。
 
@@ -146,7 +146,7 @@ If you choose ElevenLabs for both Read aloud and Transcribe, one key is enough. 
 
 - **看不到字幕**：先在视频自己的播放器里打开英文字幕，再刷新页面。视频本身没有英文字幕，就没法翻译。
 - **字幕停了**：打开上面说的小窗口，它会告诉你原因和怎么办。
-- **Bilibili 和爱奇艺国际版的中文视频，想翻译成别的语言**：点小窗口里的齿轮，在 **Sites（网站）** 里打开它们。
+- **Bilibili 和爱奇艺国际版的中文视频，想翻译成别的语言**：直接能用，不用设置。你选的语言是中文时，这两个网站自动不翻译。
 - **其他问题**：[在这里写给我们](https://github.com/jinzhou5042x/quill-subtitles-public/issues)，可以写中文。这个网站叫 GitHub，要先免费注册。
 
 </details>
@@ -172,7 +172,7 @@ Necesitas una computadora con Google Chrome. No funciona en teléfonos ni en tel
 
 **Eso es todo. Es gratis, sin cuenta y sin tarjeta.** No hace falta que sigas leyendo.
 
-**Funciona en:** YouTube, Netflix, Disney+, Prime Video, HBO Max, Hulu, Apple TV, Paramount+, Peacock, discovery+, Tubi, The Roku Channel, Pluto TV, Khan Academy, Udemy, Skillshare, DataCamp, grabaciones de universidades (Panopto, Kaltura, Echo360), y los videos con subtítulos de LinkedIn, X y Facebook. Si un sitio pide suscripción, usas la tuya.
+**Funciona en:** YouTube, Netflix, Disney+, Prime Video, HBO Max, Hulu, Apple TV, Paramount+, Peacock, discovery+, Tubi, The Roku Channel, Pluto TV, Khan Academy, Udemy, Skillshare, DataCamp, TED, MIT OpenCourseWare, DeepLearning.AI, Apple Developer, Vimeo, BBC, CNN, Fox News, NBC News, Bloomberg, The Wall Street Journal, PBS, grabaciones de clases y reuniones (Panopto, Kaltura, Echo360, Zoom), y los videos con subtítulos de LinkedIn, X y Facebook. Si un sitio pide suscripción, usas la tuya.
 
 **¿Otro sitio?** Reproduce allí el video y haz clic una vez en el icono de Quill Subtitles. Si el video tiene subtítulos en inglés, aparecen los tuyos.
 
