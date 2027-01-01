@@ -2,11 +2,11 @@
 
 **Official website: [quillsubtitles.com](https://quillsubtitles.com/)**, in [English](https://quillsubtitles.com/) · [中文](https://quillsubtitles.com/zh/) · [हिन्दी](https://quillsubtitles.com/hi/) · [Español](https://quillsubtitles.com/es/) · [العربية](https://quillsubtitles.com/ar/) · [Français](https://quillsubtitles.com/fr/) · [বাংলা](https://quillsubtitles.com/bn/) · [Português](https://quillsubtitles.com/pt/) · [Русский](https://quillsubtitles.com/ru/) · [Indonesia](https://quillsubtitles.com/id/)
 
-**Quill Subtitles puts your language above a video's own subtitles, translated by the AI model you choose: GPT, Claude, Gemini, Kimi, Qwen or DeepSeek.** The AI reads the scene, not a lone sentence. The Chrome extension is free and has no subscription; you pay the AI company its own price, from about a cent an episode. You watch where you always do: on Netflix, YouTube, Disney+, Prime Video, HBO Max and 68 other sites.
+**Quill Subtitles puts your language above a video's own subtitles, translated by the AI model you choose: GPT, Claude, Gemini, Kimi, Qwen or DeepSeek.** The AI reads the scene, not a lone sentence. The Chrome extension is free, without a subscription. You pay only the AI company, from about a cent an episode, and only once you have connected it yourself. You watch where you always do: on Netflix, YouTube, Disney+, Prime Video, HBO Max and 68 other sites.
 
 ### [➜ Add Quill Subtitles to Chrome, free](https://chromewebstore.google.com/detail/bpfhbkkdmommobklkndkfagejfpbnjno)
 
-**This blue link is the download.** It opens the Chrome Web Store; no account, no card, no ads. You do not need the green **Code** button: the source code is not here, for Quill Subtitles is free but not open source. This page is for facts, questions and reports.
+**This blue link is the download.** It opens the Chrome Web Store; the extension is free, with no account, no card and no ads. You do not need the green **Code** button: Quill Subtitles is not open source, but you can read every file of it once it is installed: [how to check it](#is-it-safe). This page is for facts, questions and reports.
 
 For Google Chrome on a computer. Chrome on a phone or tablet cannot add extensions. Version 1.60.0, 31 December 2026.
 
@@ -21,12 +21,13 @@ You need a computer with **Google Chrome**. That is a program for opening websit
 1. **[Open the Chrome Web Store](https://chromewebstore.google.com/detail/bpfhbkkdmommobklkndkfagejfpbnjno)** and click **Add to Chrome**. Chrome asks whether you are sure; that is normal, the reason is below. Click **Add extension**.
 2. A page opens by itself. **Choose your language** and click **Try it on a video**.
 3. **Play a video and turn on the subtitles it already has,** usually the English ones (often a **CC** button at the bottom of the picture). Quill Subtitles reads them and writes your language above. The first time this can take a minute or two.
+4. **Choose the AI that translates.** Click the **puzzle piece** at the top right of Chrome, then **Quill Subtitles**, then the **gear**, and pick a model. We would start with GPT-6.1 Terra, by OpenAI. You open an account with that company and it gives you a key: a long password that you paste in once. Never done that? **Copy the prompt** on the same page copies a text; paste it into any AI chat and it guides you step by step.
 
 **Why does Chrome ask?** The extension may read and change data on 73 sites, [all listed on the website](https://quillsubtitles.com/#sites). Your bank and your email are not among them. Facebook, X, Reddit and LinkedIn are, because people watch videos there: it looks only for the videos and their subtitles, not for your posts or messages. What it changes is the picture: one line more.
 
 **Which language are the video's subtitles in?** English: you change nothing, whatever the voices speak. Another one: click the **puzzle piece** at the top right of Chrome, then **Quill Subtitles**. A small window opens. Under **From**, choose that language. It stays until you change it.
 
-**Now choose your AI model.** In the small window, click the gear and pick one. We would start with GPT-6.1 Terra: about $0.14 an episode, paid to OpenAI. You need a key from that company, and **Copy the prompt** on the setup page gives you a text with which any AI chat guides you to it. Here are [all models with their prices](https://quillsubtitles.com/#translators). Until you have one, Chrome's built-in translator fills in: free, but rough.
+**Who can charge you?** Not we. Only the AI company can, and only after you have opened an account there and entered its key: about $0.14 an episode with GPT-6.1 Terra, $0.01 with the cheapest of [our top five](https://quillsubtitles.com/#translators). Set a spending limit there too. Until you connect one, Chrome's built-in translator fills in: free, but rough.
 
 ## What others charge for is free here
 
@@ -34,7 +35,7 @@ You need a computer with **Google Chrome**. That is a program for opening websit
 
 | What you want | In Quill Subtitles | Other extensions |
 | --- | --- | --- |
-| **Your language on Netflix, where Netflix does not have it** | **Free,** on Netflix and 72 other sites. An AI model is paid to its company, from about $0.01 an episode | Language Reactor charges $5.95 a month for it |
+| **Your language on Netflix, where Netflix does not have it** | **No subscription,** on Netflix and 72 other sites. You pay only the AI company you choose, from about $0.01 an episode | Language Reactor charges $5.95 a month for it |
 | **Two languages on more than YouTube and Netflix** | **Free,** on all 73 sites | eJOY wants a paid plan for it |
 | **Subtitles to download** | **Free,** as .txt, .srt, .vtt or .ass | Immersive Translate charges from $6.99 a month for it, on YouTube |
 | **Subtitles made from the sound** | **Free,** live video too. Needs an AI model on your computer: a good graphics card and a few gigabytes to download | Only in the paid plans of Immersive Translate (1,000 minutes a month), Trancy (YouTube, 40 videos a day) and Language Reactor (Netflix) |
