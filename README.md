@@ -1,6 +1,6 @@
 # Quill Subtitles
 
-**Official website: [quillsubtitles.com](https://quillsubtitles.com/)**, in [English](https://quillsubtitles.com/) · [中文](https://quillsubtitles.com/zh/) · [हिन्दी](https://quillsubtitles.com/hi/) · [Español](https://quillsubtitles.com/es/) · [العربية](https://quillsubtitles.com/ar/) · [Français](https://quillsubtitles.com/fr/) · [বাংলা](https://quillsubtitles.com/bn/) · [Português](https://quillsubtitles.com/pt/) · [Русский](https://quillsubtitles.com/ru/) · [Indonesia](https://quillsubtitles.com/id/)
+**Official website: [quillsubtitles.com](https://quillsubtitles.com/)**, in [English](https://quillsubtitles.com/) · [中文](https://quillsubtitles.com/zh/) · [हिन्दी](https://quillsubtitles.com/hi/) · [Español](https://quillsubtitles.com/es/) · [العربية](https://quillsubtitles.com/ar/) · [Français](https://quillsubtitles.com/fr/) · [বাংলা](https://quillsubtitles.com/bn/) · [Português](https://quillsubtitles.com/pt/) · [Русский](https://quillsubtitles.com/ru/) · [Indonesia](https://quillsubtitles.com/id/) · [日本語](https://quillsubtitles.com/ja/) · [한국어](https://quillsubtitles.com/ko/) · [Deutsch](https://quillsubtitles.com/de/) · [Italiano](https://quillsubtitles.com/it/) · [Türkçe](https://quillsubtitles.com/tr/) · [Tiếng Việt](https://quillsubtitles.com/vi/)
 
 **Quill Subtitles puts your language above a video's own subtitles, translated by the AI model you choose: GPT, Claude, Gemini, Kimi, Qwen or DeepSeek.** The AI reads the scene, not a lone sentence. The Chrome extension is free, without a subscription. You pay only the AI company, from about a cent an episode, and only once you have connected it yourself. You watch where you always do: on Netflix, YouTube, Disney+, Prime Video, HBO Max and 68 other sites.
 
@@ -8,7 +8,7 @@
 
 **This blue link is the download.** It opens the Chrome Web Store; the extension is free, with no account, no card and no ads. You do not need the green **Code** button: Quill Subtitles is not open source, but you can read every file of it once it is installed: [how to check it](#is-it-safe). This page is for facts, questions and reports.
 
-For Google Chrome on a computer. Chrome on a phone or tablet cannot add extensions. Version 1.60.0, 31 December 2026.
+For Google Chrome on a computer. Chrome on a phone or tablet cannot add extensions. Version 1.61.2, 31 December 2026.
 
 <img src="docs/pictures/film-es.png" width="560" alt="A film with dual subtitles by Quill Subtitles: Spanish on top, English underneath"> <img src="docs/pictures/popup-es.png" width="220" alt="The window of Quill Subtitles, with its switches and sliders">
 
@@ -73,7 +73,7 @@ Most of the world watches films and series made in someone else's language. Ther
 | **Translation with context** | AI models get the title and the lines around, as one scene. [How a line gets translated](https://quillsubtitles.com/#lines) |
 | **Read aloud** | Speaks the translation along with the film. Paid: $0.30 to $1 an episode, to a speech service |
 | **Transcribe** | Writes down and translates what is said in a tab, live video too. Free with an AI model on your computer, or about $0.22 an hour, to a speech service. Copy-protected streams may stay silent |
-| **Yours to keep and to shape** | Download subtitles as .txt, .srt, .vtt or .ass. Font, size, colors, position, speed, repeating a line from the keyboard |
+| **Yours to keep and to shape** | Download subtitles as .txt, .srt, .vtt or .ass, or open a subtitle file of your own. Show the translation or only the original. Font, size, colors, position, speed, repeating a line from the keyboard |
 
 ## Compared with Immersive Translate, Language Reactor, eJOY and Trancy
 
@@ -91,7 +91,7 @@ What the others offer is from their own pages, read on 31 December 2026. "Not me
 | **Look up and save words** | No | Looks words up | Yes, its main strength | Yes, its main strength | Yes |
 | **Web pages and PDF** | No. Quill Subtitles is made and tuned for video subtitles only | Yes, its main strength | Web pages and books | Yes | Yes |
 
-**Take another one if** you want to save words and practice them (Language Reactor, Trancy), or to translate web pages and PDF files (Immersive Translate). You can also use both, and turn Quill Subtitles off on a site with one click.
+**Take another one if** you want to save words and practice them (Language Reactor, Trancy), or to translate web pages and PDF files (Immersive Translate). You can also use both, and turn Quill Subtitles off on a site with one click in the settings.
 
 ## What it does not do
 
