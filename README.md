@@ -84,7 +84,7 @@ What the others offer is from their own pages, read on 31 December 2026. "Not me
 ## What it does not do
 
 - **There is no word book.** You cannot look up a word with a click, or save words to learn later.
-- **Chrome's built-in translator is a stopgap.** In our own test, into Chinese, it scored 31 of 100, and about six lines in ten had a serious mistake. The best AI models come close to 90. Connect one for a translation worth reading.
+- **Chrome's built-in translator is a stopgap.** In our own test it scored 31 of 100, and about six lines in ten had a serious mistake. The best AI models come close to 90. Connect one for a translation worth reading.
 - It is for Google Chrome 138 or later, or Microsoft Edge 148 or later, on a computer, not for Firefox, Safari, phones or TVs.
 - Translate needs subtitles in the language you choose. For a video without them there is Transcribe: it finds out by itself which of 54 languages it hears.
 
