@@ -59,7 +59,7 @@ Most of the world watches films and series made in someone else's language. Ther
 | **55 languages** | You choose the language of the subtitles and your own. AI models know them all |
 | **Careful with your credit** | It translates about three minutes ahead of you and keeps every line you paid for. [How credit gets wasted, and how not](https://quillsubtitles.com/models/#key) |
 | **Translation with context** | AI models get the title and the lines around, as one scene. [How a line gets translated](https://quillsubtitles.com/features/#lines) |
-| **Speak** | Speaks the translation along with the film. Paid: $0.30 to $1 an episode, to a speech service |
+| **Speak** | Speaks the translation along with the film. Paid: about $0.15 to $2.50 an episode, depending on the speech service |
 | **Transcribe** | Writes down and translates what is said in a tab, live video too. Free with an AI model on your computer, or about $0.22 an hour, to a speech service. Copy-protected streams may stay silent |
 | **Yours to keep and to shape** | Download subtitles as .txt, .srt, .vtt or .ass, or open a subtitle file of your own. Show the translation or only the original. Font, size, colors, position, speed, repeating a line from the keyboard |
 
