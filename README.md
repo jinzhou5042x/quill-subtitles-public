@@ -21,13 +21,13 @@ You need a computer with **Google Chrome**. That is a program for opening websit
 1. **[Open the Chrome Web Store](https://chromewebstore.google.com/detail/bpfhbkkdmommobklkndkfagejfpbnjno)** and click **Add to Chrome**. Chrome asks whether you are sure; that is normal, the reason is below. Click **Add extension**.
 2. A page opens by itself. **Choose your language** and click **Try it on a video**.
 3. **Play a video and turn on the subtitles it already has,** usually the English ones (often a **CC** button at the bottom of the picture). Quill Subtitles reads them and writes your language above. The first time this can take a minute or two. These first lines come from Chrome's own translator and are only a stand-in: step 4 brings the good translation.
-4. **Choose the AI that translates.** Click the **puzzle piece** at the top right of Chrome, then **Quill Subtitles**, then the **gear**, and pick a model. We would start with GPT-6.1 Terra, by OpenAI. You open an account with that company and it gives you a key: a long password that you paste in once. Never done that? **Copy the prompt** on the same page copies a text; paste it into any AI chat and it guides you step by step.
+4. **Choose the AI that translates.** Click the **puzzle piece** at the top right of Chrome, then **Quill Subtitles**, then the **gear**, and pick a model. We would start with GPT-6.1 Terra, by OpenAI. You open an account with that company and it gives you a key: a long password that you paste in once. The company wants a first payment of $1 to $5, see below. Until you do this step, Chrome's translator goes on, for as long as you like. Never done that? **Copy the prompt** on the same page copies a text; paste it into any AI chat and it guides you step by step.
 
 **Why does Chrome ask?** The extension may read and change data on 73 sites, [all listed on the website](https://quillsubtitles.com/#sites). Your bank and your email are not among them. Facebook, X, Reddit and LinkedIn are, because people watch videos there: it looks only for the videos and their subtitles, not for your posts or messages. What it changes is the picture: one line more.
 
 **Which language are the video's subtitles in?** English: you change nothing, whatever the voices speak. Another one: click the **puzzle piece**, then **Quill Subtitles**, and choose it under **From**. **Learning Spanish?** Turn on the Spanish subtitles, set From to Spanish and **Into** to English: you read the Spanish with the English above it.
 
-**Who can charge you?** Not we. Only the AI company can, and only after you have opened an account there and entered its key. Thirty episodes a month come to about $4 with GPT-6.1 Terra, or $1.20 with Kimi K3.2 Flash; in a month without films you pay nothing.
+**Who can charge you?** Not we. Only the AI company can, and only after you have opened an account there and entered its key. Thirty episodes a month come to about $4 with GPT-6.1 Terra, or $1.20 with Kimi K3.2 Flash; in a month without films you pay nothing. An episode here is 45 minutes; a two-hour film costs about $0.40 or $0.10.
 
 | To begin with | Smallest first payment | Enough for |
 | --- | --- | --- |
@@ -51,8 +51,8 @@ You need a computer with **Google Chrome**. That is a program for opening websit
 ## Is it safe?
 
 - **We never charge you, and we never ask for a card.** You could only ever pay another company, if you open an account there yourself and enter its key in the settings.
-- **It does not read your passwords, payment details or browsing history.** On the video sites it knows, it reads the subtitles and the title. On any other page it does nothing until you click its icon there.
-- **No server of ours is in between.** Subtitles go straight from your browser to the AI company you chose. With an open model, or with Chrome's own translator, they never leave your computer.
+- **It does not read your passwords, payment details or browsing history.** On the video sites it knows, it reads the subtitles and the title. On any other page it does nothing until you click its icon there. The one exception is a player of these sites built into another page, such as a YouTube video in an article.
+- **No server of ours is in between.** Subtitles and the video's title go straight from your browser to the AI company you chose. With an open model, or with Chrome's own translator, they never leave your computer.
 - **It is not open source, but you can check it.** An extension is plain files on your computer: after installing, open `chrome://version`, go to the folder named there as Profile Path, then **Extensions**, then `bpfhbkkdmommobklkndkfagejfpbnjno`. Nothing in it is scrambled, and Chrome's developer tools show what it sends. What it reads, saves and sends is also in the [privacy policy](https://quillsubtitles.com/privacy/).
 - **To remove it:** right-click **Quill Subtitles** under the puzzle piece, then **Remove from Chrome**.
 
@@ -82,7 +82,7 @@ What the others offer is from their own pages, read on 31 December 2026. "Not me
 | | Quill Subtitles | Immersive Translate | Language Reactor | eJOY | Trancy |
 | --- | --- | --- | --- | --- | --- |
 | **Made for** | Watching with two languages | Translating web pages, PDF and video | Learning a language with video | Learning English with video, web pages and PDF | Learning a language with video and web pages |
-| **Price** | Free, no paid plan | Free; Pro from $6.99 a month | Free; Pro $5.95 a month | Free for YouTube and Netflix; three paid plans | Free; Premium $2.27 a month, paid by the year |
+| **Price** | The extension is free, no paid plan. An AI model is paid to its company: about $1.20 to $4 for thirty episodes | Free; Pro from $6.99 a month | Free; Pro $5.95 a month | Free for YouTube and Netflix; three paid plans | Free; Premium $2.27 a month, paid by the year |
 | **Video sites** | 73 sites it knows by name, and most other pages with a video. Transcribe: almost any site with sound | More than 100, by its own count | Netflix and YouTube | YouTube, Netflix, Coursera, Udemy, LinkedIn, MasterClass and more | YouTube, Netflix, HBO, Disney+, TED, Coursera, Udemy and more |
 | **Free AI on your own computer** | Yes, with Ollama | Yes, with Ollama | Not mentioned | Not mentioned | Not mentioned |
 | **Quality score and price of each AI model** | Yes, from our own test | Not mentioned | Not mentioned | Not mentioned | Not mentioned |
