@@ -8,11 +8,11 @@
 
 **This blue link is the download.** It opens the Chrome Web Store; the extension is free, with no account, no card and no ads. You do not need the green **Code** button: Quill Subtitles is not open source, but you can read every file of it once it is installed: [how to check it](#is-it-safe). This page is for facts, questions and reports.
 
-For Google Chrome on a computer. Chrome on a phone or tablet cannot add extensions. Version 1.61.4, 31 December 2026.
+For Google Chrome on a computer. Chrome on a phone or tablet cannot add extensions. Version 1.62.4, 31 December 2026. The newest version is in review at Google; some of what this page describes comes with it.
 
 <img src="docs/pictures/film-es.png" width="560" alt="A film with dual subtitles by Quill Subtitles: Spanish on top, English underneath"> <img src="docs/pictures/popup-es.png" width="220" alt="The window of Quill Subtitles, with its switches and sliders">
 
-The upper line is added by Quill Subtitles, the lower one is the film's own. Beside it, the small window that opens when you click the icon: only **Translate** is needed. **Read aloud** and **Transcribe** are extras, off until you set them up.
+The upper line is added by Quill Subtitles, the lower one is the film's own. Beside it, the small window that opens when you click the icon: only **Translate** is needed. **Read translation aloud** and **Transcribe** are extras, off until you set them up.
 
 ## How to start
 
@@ -71,7 +71,7 @@ Most of the world watches films and series made in someone else's language. Ther
 | **55 languages** | You choose the language of the subtitles and your own. AI models know them all |
 | **Careful with your credit** | It translates about three minutes ahead of you and keeps every line you paid for. [How credit gets wasted, and how not](https://quillsubtitles.com/#key) |
 | **Translation with context** | AI models get the title and the lines around, as one scene. [How a line gets translated](https://quillsubtitles.com/#lines) |
-| **Read aloud** | Speaks the translation along with the film. Paid: $0.30 to $1 an episode, to a speech service |
+| **Read translation aloud** | Speaks the translation along with the film. Paid: $0.30 to $1 an episode, to a speech service |
 | **Transcribe** | Writes down and translates what is said in a tab, live video too. Free with an AI model on your computer, or about $0.22 an hour, to a speech service. Copy-protected streams may stay silent |
 | **Yours to keep and to shape** | Download subtitles as .txt, .srt, .vtt or .ass, or open a subtitle file of your own. Show the translation or only the original. Font, size, colors, position, speed, repeating a line from the keyboard |
 
@@ -97,7 +97,7 @@ What the others offer is from their own pages, read on 31 December 2026. "Not me
 
 - **There is no word book.** You cannot look up a word with a click, or save words to learn later.
 - **Chrome's built-in translator is a stopgap.** In our own test, into Chinese, it scored 31 of 100, and about six lines in ten had a serious mistake. The best AI models come close to 90. Connect one for a translation worth reading.
-- It is for Google Chrome 138 or later on a computer, not for Firefox, Safari, phones or TVs.
+- It is for Google Chrome 138 or later, or Microsoft Edge 148 or later, on a computer, not for Firefox, Safari, phones or TVs.
 - Translate needs subtitles in the language you choose. For a video without them there is Transcribe: it finds out by itself which of 54 languages it hears.
 
 ## Questions and ideas
