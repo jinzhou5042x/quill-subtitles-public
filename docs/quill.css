@@ -15,6 +15,8 @@
   --paper-shadow:0 0 0 1px rgba(29,28,25,.07),0 3px 6px -2px rgba(29,28,25,.05),0 14px 28px -12px rgba(29,28,25,.14);
   --popover:0 12px 32px -8px rgba(29,28,25,.18),0 2px 6px rgba(29,28,25,.06);
   --backdrop:rgba(29,28,25,.36);--knob:#fff;--knob-on:#fff;--switch:#6d695f;
+  /* One material for what can be moved: a groove in the paper, and a sheet lying in it. */
+  --slot:color-mix(in srgb,var(--fg) 9%,var(--surface));--sheet:var(--elevated);--lift:0 1px 3px rgba(20,18,12,.2),0 0 0 .5px rgba(20,18,12,.14);
   --ui:"Inter Variable","Inter",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
   --read:"Newsreader","Iowan Old Style","Palatino Linotype",Georgia,serif;
   /* The type. The serif: a title 32, a heading 21, the name of a view, a tab or a model 18, and one italic, for what is said of a part of the
@@ -41,7 +43,8 @@
     --pencil:color-mix(in srgb,#c8643b 70%,#f3e6da);
     --paper-shadow:0 0 0 1px rgba(255,240,220,.07),0 -1px 0 rgba(255,240,220,.1),0 18px 36px -14px rgba(0,0,0,.65);
     --popover:0 12px 32px -8px rgba(0,0,0,.6),0 2px 6px rgba(0,0,0,.35);
-    --backdrop:rgba(0,0,0,.6);--knob:#ece9e2;--knob-on:#15161f;--switch:#756f66
+    --backdrop:rgba(0,0,0,.6);--knob:#ece9e2;--knob-on:#15161f;--switch:#756f66;
+    --slot:var(--subtle);--sheet:color-mix(in srgb,var(--fg) 20%,var(--surface))
   }
 }
 
@@ -54,20 +57,18 @@
 /* The pen's tick: in use, done, saved. */
 i.tick{flex:none;display:inline-block;width:13px;height:11px;background:currentColor;clip-path:var(--tick)}
 
-/* Sliders, in the popup and in Settings: a thin track filled up to the value (--p, ui.js); under the finger the thumb grows. */
+/* Sliders, in the popup and in Settings: a groove filled with ink up to the value (--p, ui.js); under the finger the thumb grows. */
 input[type=range]{--p:50%;min-width:0;height:28px;margin:0;background:none;cursor:pointer;appearance:none}
-input[type=range]::-webkit-slider-runnable-track{height:2px;background:linear-gradient(to right,var(--fg) var(--p),var(--mark) var(--p))}
-input[type=range]:is(:hover,:focus-visible,:active)::-webkit-slider-runnable-track{background:linear-gradient(to right,var(--accent) var(--p),var(--mark) var(--p))}
-input[type=range]::-webkit-slider-thumb{appearance:none;width:14px;height:14px;margin-top:-6px;border-radius:50%;background:var(--fg);border:0;transition:transform var(--quick) var(--ease),background var(--quick) var(--ease)}
-input[type=range]:is(:hover,:focus-visible,:active)::-webkit-slider-thumb{background:var(--accent)}
-input[type=range]:active::-webkit-slider-thumb{transform:scale(1.286)}
+input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:linear-gradient(to right,var(--accent) var(--p),var(--slot) var(--p))}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:18px;height:18px;margin-top:-6px;border-radius:50%;background:var(--knob);border:0;box-shadow:var(--lift);transition:transform var(--quick) var(--ease)}
+input[type=range]:active::-webkit-slider-thumb{transform:scale(1.15)}
 
-/* − and + beside a slider: one step each, held down one after the other. Drawn with the track's own line. */
-button.step{position:relative;flex:none;width:28px;height:28px;padding:0;border:0;border-radius:4px;font-size:0;color:var(--muted);background:none}
-button.step[id$=Down]:before,button.step[id$=Up]:before,button.step[id$=Up]:after{content:"";position:absolute;left:9px;top:13px;width:10px;border-top:2px solid}
+/* − and + beside a slider: one step each, held down one after the other. Two buttons of the same groove. */
+button.step{position:relative;flex:none;width:24px;height:24px;margin:2px;padding:0;border:0;border-radius:50%;font-size:0;color:var(--muted);background:var(--slot)}
+button.step[id$=Down]:before,button.step[id$=Up]:before,button.step[id$=Up]:after{content:"";position:absolute;left:7.5px;top:11.25px;width:9px;border-top:1.5px solid}
 button.step[id$=Up]:after{rotate:90deg}
-button.step:hover:not(:disabled){color:var(--fg);background:var(--hover)}
-button.step:active:not(:disabled){background:var(--pressed);transform:none}
+button.step:hover:not(:disabled){color:var(--accent-text)}
+button.step:active:not(:disabled){background:var(--sheet);box-shadow:var(--lift);transform:none}
 button.step:disabled{opacity:.5}
 
 /* Lists: Chrome 135 and later draw the open list in the page, so it can be a sheet of Quill's paper; it stays a real
