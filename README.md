@@ -20,14 +20,14 @@ You need a computer with **Google Chrome**. That is a program for opening websit
 
 1. **[Open the Chrome Web Store](https://chromewebstore.google.com/detail/bpfhbkkdmommobklkndkfagejfpbnjno)** and click **Add to Chrome**. Chrome asks whether you are sure; that is normal, the reason is below. Click **Add extension**.
 2. A page opens by itself. **Choose your language** and click **Try it on a video**.
-3. **Play a video and turn on the subtitles it already has,** usually the English ones (often a **CC** button at the bottom of the picture). Quill Subtitles reads them and writes your language above. The first time this can take a minute or two.
+3. **Play a video and turn on the subtitles it already has,** usually the English ones (often a **CC** button at the bottom of the picture). Quill Subtitles reads them and writes your language above. The first time this can take a minute or two. These first lines come from Chrome's own translator and are only a stand-in: step 4 brings the good translation.
 4. **Choose the AI that translates.** Click the **puzzle piece** at the top right of Chrome, then **Quill Subtitles**, then the **gear**, and pick a model. We would start with GPT-6.1 Terra, by OpenAI. You open an account with that company and it gives you a key: a long password that you paste in once. Never done that? **Copy the prompt** on the same page copies a text; paste it into any AI chat and it guides you step by step.
 
 **Why does Chrome ask?** The extension may read and change data on 73 sites, [all listed on the website](https://quillsubtitles.com/#sites). Your bank and your email are not among them. Facebook, X, Reddit and LinkedIn are, because people watch videos there: it looks only for the videos and their subtitles, not for your posts or messages. What it changes is the picture: one line more.
 
 **Which language are the video's subtitles in?** English: you change nothing, whatever the voices speak. Another one: click the **puzzle piece**, then **Quill Subtitles**, and choose it under **From**. **Learning Spanish?** Turn on the Spanish subtitles, set From to Spanish and **Into** to English: you read the Spanish with the English above it.
 
-**Who can charge you?** Not we. Only the AI company can, and only after you have opened an account there and entered its key. Thirty episodes a month come to about $4 with GPT-6.1 Terra, or $1.20 with Kimi K3.2 Flash; in a month without films you pay nothing. Until you connect one, Chrome's built-in translator fills in: free, but rough.
+**Who can charge you?** Not we. Only the AI company can, and only after you have opened an account there and entered its key. Thirty episodes a month come to about $4 with GPT-6.1 Terra, or $1.20 with Kimi K3.2 Flash; in a month without films you pay nothing.
 
 | To begin with | Smallest first payment | Enough for |
 | --- | --- | --- |
@@ -69,7 +69,7 @@ Most of the world watches films and series made in someone else's language. Ther
 | **Light and quiet** | Two lines on the picture and one small window. If something stops, it says why and shows the button that fixes it |
 | **73 sites** | Netflix, YouTube, Disney+, Udemy, TED, LinkedIn and [many more](https://quillsubtitles.com/#sites), and most other pages with a video after one click. Your favorite is not here? [Write to us](mailto:support@quillsubtitles.com) |
 | **55 languages** | You choose the language of the subtitles and your own. AI models know them all |
-| **Careful with your credit** | It translates about three minutes ahead of you and pays for no line twice. [How credit gets wasted, and how not](https://quillsubtitles.com/#key) |
+| **Careful with your credit** | It translates about three minutes ahead of you and keeps every line you paid for. [How credit gets wasted, and how not](https://quillsubtitles.com/#key) |
 | **Translation with context** | AI models get the title and the lines around, as one scene. [How a line gets translated](https://quillsubtitles.com/#lines) |
 | **Read aloud** | Speaks the translation along with the film. Paid: $0.30 to $1 an episode, to a speech service |
 | **Transcribe** | Writes down and translates what is said in a tab, live video too. Free with an AI model on your computer, or about $0.22 an hour, to a speech service. Copy-protected streams may stay silent |
