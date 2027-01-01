@@ -25,9 +25,15 @@ You need a computer with **Google Chrome**. That is a program for opening websit
 
 **Why does Chrome ask?** The extension may read and change data on 73 sites, [all listed on the website](https://quillsubtitles.com/#sites). Your bank and your email are not among them. Facebook, X, Reddit and LinkedIn are, because people watch videos there: it looks only for the videos and their subtitles, not for your posts or messages. What it changes is the picture: one line more.
 
-**Which language are the video's subtitles in?** English: you change nothing, whatever the voices speak. Another one: click the **puzzle piece** at the top right of Chrome, then **Quill Subtitles**. A small window opens. Under **From**, choose that language. It stays until you change it.
+**Which language are the video's subtitles in?** English: you change nothing, whatever the voices speak. Another one: click the **puzzle piece**, then **Quill Subtitles**, and choose it under **From**. **Learning Spanish?** Turn on the Spanish subtitles, set From to Spanish and **Into** to English: you read the Spanish with the English above it.
 
-**Who can charge you?** Not we. Only the AI company can, and only after you have opened an account there and entered its key: about $0.14 an episode with GPT-6.1 Terra, $0.01 with the cheapest of [our top five](https://quillsubtitles.com/#translators). Set a spending limit there too. Until you connect one, Chrome's built-in translator fills in: free, but rough.
+**Who can charge you?** Not we. Only the AI company can, and only after you have opened an account there and entered its key. Thirty episodes a month come to about $4 with GPT-6.1 Terra, or $1.20 with Kimi K3.2 Flash; in a month without films you pay nothing. Until you connect one, Chrome's built-in translator fills in: free, but rough.
+
+| To begin with | Smallest first payment | Enough for |
+| --- | --- | --- |
+| **OpenAI**: GPT-6.1 Terra | $5; what you do not use expires after a year | About 35 episodes |
+| **Kimi**: Kimi K3.2 Flash | $1 | About 24 episodes |
+| **OpenRouter**: one key for many companies | $5 of credit costs $5.80 by card. Alipay in some countries, and USDC | About 35 episodes with GPT-6.1 Terra |
 
 ## What others charge for is free here
 
