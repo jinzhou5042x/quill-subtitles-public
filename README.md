@@ -8,7 +8,7 @@
 
 **This blue link is the download.** It opens the Chrome Web Store; the extension is free, with no account, no card and no ads. You do not need the green **Code** button: Quill Subtitles is not open source, but you can read every file of it once it is installed: [how to check it](#is-it-safe). This page is for facts, questions and reports.
 
-For Google Chrome on a computer. Chrome on a phone or tablet cannot add extensions. Version 1.61.2, 31 December 2026.
+For Google Chrome on a computer. Chrome on a phone or tablet cannot add extensions. Version 1.61.4, 31 December 2026.
 
 <img src="docs/pictures/film-es.png" width="560" alt="A film with dual subtitles by Quill Subtitles: Spanish on top, English underneath"> <img src="docs/pictures/popup-es.png" width="220" alt="The window of Quill Subtitles, with its switches and sliders">
 
@@ -16,18 +16,18 @@ The upper line is added by Quill Subtitles, the lower one is the film's own. Bes
 
 ## How to start
 
-You need a computer with **Google Chrome**. That is a program for opening websites, with a round red, yellow, green and blue icon; the Google search page is not the same. No such icon? [Get Chrome](https://www.google.com/chrome/), it is free and takes nothing away from the browser you have. Then open quillsubtitles.com in it.
+You need a computer with **Google Chrome**. That is a program for opening websites, with a round red, yellow, green and blue icon; the Google search page is not the same. No such icon? [Get Chrome](https://www.google.com/chrome/), it is free, and you can keep the browser you have. Then open quillsubtitles.com in it.
 
 1. **[Open the Chrome Web Store](https://chromewebstore.google.com/detail/bpfhbkkdmommobklkndkfagejfpbnjno)** and click **Add to Chrome**. Chrome asks whether you are sure; that is normal, the reason is below. Click **Add extension**.
 2. A page opens by itself. **Choose your language** and click **Try it on a video**.
 3. **Play a video and turn on the subtitles it already has,** usually the English ones (often a **CC** button at the bottom of the picture). Quill Subtitles reads them and writes your language above. The first time this can take a minute or two. These first lines come from Chrome's own translator and are only a stand-in: step 4 brings the good translation.
-4. **Choose the AI that translates.** Click the **puzzle piece** at the top right of Chrome, then **Quill Subtitles**, then the **gear**, and pick a model. We would start with GPT-6.1 Terra, by OpenAI. You open an account with that company and it gives you a key: a long password that you paste in once. The company wants a first payment of $1 to $5, see below. Until you do this step, Chrome's translator goes on, for as long as you like. Never done that? **Copy the prompt** on the same page copies a text; paste it into any AI chat and it guides you step by step.
+4. **Choose the AI that translates. This can wait:** until then Chrome's translator goes on, for as long as you like. Click the **puzzle piece** at the top right of Chrome, then **Quill Subtitles**, then the **gear**, and pick a model. We would start with GPT-6.1 Terra, by OpenAI. On the company's website you open an account, pay in a first amount ($5 at OpenAI, $1 at Kimi, see below) and make a key: a long password that you copy there and paste into Quill Subtitles, once. Never done that? **Copy the prompt,** in the same settings, copies a text; paste it into any AI chat and it guides you step by step.
 
 **Why does Chrome ask?** The extension may read and change data on 73 sites, [all listed on the website](https://quillsubtitles.com/#sites). Your bank and your email are not among them. Facebook, X, Reddit and LinkedIn are, because people watch videos there: it looks only for the videos and their subtitles, not for your posts or messages. What it changes is the picture: one line more.
 
 **Which language are the video's subtitles in?** English: you change nothing, whatever the voices speak. Another one: click the **puzzle piece**, then **Quill Subtitles**, and choose it under **From**. **Learning Spanish?** Turn on the Spanish subtitles, set From to Spanish and **Into** to English: you read the Spanish with the English above it.
 
-**Who can charge you?** Not we. Only the AI company can, and only after you have opened an account there and entered its key. Thirty episodes a month come to about $4 with GPT-6.1 Terra, or $1.20 with Kimi K3.2 Flash; in a month without films you pay nothing. An episode here is 45 minutes; a two-hour film costs about $0.40 or $0.10.
+**Who can charge you?** Not us. Only the AI company can, and only after you have opened an account there and entered its key. Thirty episodes a month come to about $4 with GPT-6.1 Terra, or $1.20 with Kimi K3.2 Flash; if you watch nothing for a month, you pay nothing. An episode here is 45 minutes; a two-hour film costs about $0.40 or $0.10.
 
 | To begin with | Smallest first payment | Enough for |
 | --- | --- | --- |
