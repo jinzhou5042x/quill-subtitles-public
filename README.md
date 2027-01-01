@@ -8,7 +8,7 @@
 
 **This blue link is the download.** It opens the Chrome Web Store; the extension is free, with no account, no card and no ads. You do not need the green **Code** button: Quill Subtitles is not open source, but you can read every file of it once it is installed: [how to check it](#is-it-safe). This page is for facts, questions and reports.
 
-For Google Chrome on a computer. Chrome on a phone or tablet cannot add extensions. Version 1.62.4, 31 December 2026. The newest version is in review at Google; some of what this page describes comes with it.
+For Google Chrome on a computer. Chrome on a phone or tablet cannot add extensions. Version 1.62.5, 31 December 2026. The newest version is in review at Google; some of what this page describes comes with it.
 
 <img src="docs/pictures/film-es.png" width="560" alt="A film with dual subtitles by Quill Subtitles: Spanish on top, English underneath"> <img src="docs/pictures/popup-es.png" width="220" alt="The window of Quill Subtitles, with its switches and sliders">
 
