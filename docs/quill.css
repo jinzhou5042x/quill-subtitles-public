@@ -88,11 +88,13 @@ button.step:disabled{opacity:.5}
   /* What it says, when that is in an element of its own (closed, ui.js): too long, it ends in an ellipsis. */
   select>button{all:unset;min-width:0;overflow:hidden;text-overflow:ellipsis;pointer-events:none}
   select::picker-icon{display:none}
-  /* Below its field, or above where it does not fit. */
+  /* Where every list opens, by one rule: right under its field, 6px below, and never over it; above, by the same 6px, only where it does not fit below.
+     No list is taller than fits on one of the two sides in any window. Its place from left to right never changes: each page says which column
+     its lists stand in (--from, --to, --wide). */
   ::picker(select){
     text-align-last:auto;
-    position-area:block-end span-inline-end;position-try-fallbacks:block-start span-inline-end,block-end span-inline-start,block-start span-inline-start;
-    min-width:max(anchor-size(self-inline),180px);max-width:min(420px,100vw - 16px);max-height:min(392px,42vh);margin:6px 0;padding:6px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;
+    position-anchor:auto;position-area:none;inset:anchor(bottom) var(--to,auto) auto var(--from,auto);position-try:normal flip-block;
+    box-sizing:border-box;width:var(--wide);min-width:0;max-width:calc(100vw - 16px);max-height:min(392px,50vh - 30px);margin:6px 0;padding:6px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;
     border:0;border-radius:4px;background:var(--elevated);color:var(--fg);box-shadow:0 0 0 1px var(--line),var(--popover);
     opacity:0;transition:opacity var(--quick) var(--ease),translate var(--settle) var(--ease),display var(--quick) allow-discrete,overlay var(--quick) allow-discrete
   }
