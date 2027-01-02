@@ -4,13 +4,13 @@
 
 **Official website: [quillsubtitles.com](https://quillsubtitles.com/)**, in [English](https://quillsubtitles.com/) · [中文](https://quillsubtitles.com/zh/) · [हिन्दी](https://quillsubtitles.com/hi/) · [Español](https://quillsubtitles.com/es/) · [العربية](https://quillsubtitles.com/ar/) · [Français](https://quillsubtitles.com/fr/) · [বাংলা](https://quillsubtitles.com/bn/) · [Português](https://quillsubtitles.com/pt/) · [Русский](https://quillsubtitles.com/ru/) · [Indonesia](https://quillsubtitles.com/id/) · [日本語](https://quillsubtitles.com/ja/) · [한국어](https://quillsubtitles.com/ko/) · [Deutsch](https://quillsubtitles.com/de/) · [Italiano](https://quillsubtitles.com/it/) · [Türkçe](https://quillsubtitles.com/tr/) · [Tiếng Việt](https://quillsubtitles.com/vi/)
 
-**Quill Subtitles is a universal AI subtitle extension for Chrome, for people all over the world who watch videos.** Films, series, web videos, online courses and live streams, with or without subtitles of their own, in your language. Every feature is free: 55 languages, 73 sites, no subscription. **Translate** puts your language above the video's own subtitles, **Transcribe** makes subtitles from the sound, **Speak** says the translation aloud. You choose the AI and control the cost. Take GPT, Claude, Gemini, Kimi, Qwen or DeepSeek. The AI reads the scene, not a lone sentence. You pay only the AI company, from about a cent an episode, and only once you have connected it yourself. You watch where you always do: on Netflix, YouTube, Disney+, Prime Video, HBO Max and 68 other sites.
+**Quill Subtitles is a universal AI subtitle extension for Chrome and Edge, for people all over the world who watch videos.** Films, series, web videos, online courses and live streams, with or without subtitles of their own, in your language. Every feature is free: 55 languages, 73 sites, no subscription. **Translate** puts your language above the video's own subtitles, **Transcribe** makes subtitles from the sound, **Speak** says the translation aloud. You choose the AI and control the cost. Take GPT, Claude, Gemini, Kimi, Qwen or DeepSeek. The AI reads the scene, not a lone sentence. You pay only the AI company, from about a cent an episode, and only once you have connected it yourself. You watch where you always do: on Netflix, YouTube, Disney+, Prime Video, HBO Max and 68 other sites.
 
 ### [➜ Add Quill Subtitles to Chrome, free](https://chromewebstore.google.com/detail/bpfhbkkdmommobklkndkfagejfpbnjno)
 
 **This blue link is the download.** It opens the Chrome Web Store; the extension is free, with no account, no card and no ads. You do not need the green **Code** button: Quill Subtitles is not open source, but you can read every file of it once it is installed: [how to check it](#is-it-safe). This page is for facts, questions and reports.
 
-For Google Chrome on a computer. Chrome on a phone or tablet cannot add extensions. Version 1.60.0, 31 December 2026. Now in the Chrome Web Store. A few things described here come with the next update.
+For Google Chrome and Microsoft Edge on a computer. Edge users get it from [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/obfkdfjkmflajdhbgnckjkelnhadacee). Browsers on a phone or tablet cannot add it. Version 1.68.2, 1 January 2027.
 
 <img src="docs/pictures/film-es.png" width="560" alt="A film with dual subtitles by Quill Subtitles: Spanish on top, English underneath"> <img src="docs/pictures/popup-es.png" width="220" alt="The window of Quill Subtitles, with its switches and sliders">
 
@@ -20,8 +20,8 @@ The upper line is added by Quill Subtitles, the lower one is the film's own. Bes
 
 1. **[Add it to Chrome](https://chromewebstore.google.com/detail/bpfhbkkdmommobklkndkfagejfpbnjno)** on your computer.
 2. **Choose your language** on the page that opens.
-3. **Play a video with its own subtitles on.** Yours appear above them.
-4. **Connect an AI model** when you like: click the puzzle piece in Chrome, then **Quill Subtitles**, then the gear. Until then, Chrome's built-in translator fills in. [Models, prices and how to get a key](https://quillsubtitles.com/models/#translators)
+3. **Play a video.** On YouTube your subtitles appear by themselves. On other sites turn the video's own subtitles on first.
+4. **Connect an AI model** when you like: click the puzzle piece in Chrome or Edge, then **Quill Subtitles**, then the gear. Until then, Chrome's built-in translator fills in. [Models, prices and how to get a key](https://quillsubtitles.com/models/#translators)
 
 ## What others charge for is free here
 
@@ -53,14 +53,14 @@ Most of the world watches films and series made in someone else's language. Ther
 | | |
 | --- | --- |
 | **The AI model of your choice** | OpenAI, Claude, Gemini, DeepSeek, Qwen, Kimi, DeepL and others with your own API key (BYOK), from a cent an episode, or open models on your own computer with Ollama, free. We tested 30 and show [quality and prices](https://quillsubtitles.com/models/#translators) |
-| **Set it once. Watch across the web.** | Choose your language one time. From then on the translation comes by itself on every supported site, wherever the video has its subtitles on |
+| **Set it once. Watch across the web.** | Choose your language one time. From then on the translation comes by itself on every supported site. On sites other than YouTube, turn the video's own subtitles on |
 | **Light and quiet** | Two lines on the picture and one small window. If something stops, it says why and shows the button that fixes it |
 | **73 sites** | Netflix, YouTube, Disney+, Udemy, TED, LinkedIn and [many more](https://quillsubtitles.com/sites/), and most other pages with a video after one click. Your favorite is not here? [Write to us](mailto:support@quillsubtitles.com) |
 | **55 languages** | You choose the language of the subtitles and your own. AI models know them all |
 | **Careful with your credit** | It translates about three minutes ahead of you and keeps every line you paid for. [How credit gets wasted, and how not](https://quillsubtitles.com/models/#key) |
 | **Translation with context** | AI models get the title and the lines around, as one scene. [How a line gets translated](https://quillsubtitles.com/features/#lines) |
-| **Speak** | Speaks the translation along with the film. Paid: about $0.15 to $2.50 an episode, depending on the speech service |
-| **Transcribe** | Writes down and translates what is said in a tab, live video too. Free with an AI model on your computer, or about $0.22 an hour, to a speech service. Copy-protected streams may stay silent |
+| **Speak** | Speaks the translation along with the film. Paid: usually $0.40 to $1.50 an episode, depending on the speech service |
+| **Transcribe** | Writes down and translates what is said in a tab, live video too. Free with an AI model on your computer, or with a speech service (ElevenLabs: about 2.5 hours a month free, then about $0.22 an hour). Copy-protected streams may stay silent |
 | **Yours to keep and to shape** | Download subtitles as .txt, .srt, .vtt or .ass, or open a subtitle file of your own. Show the translation or only the original. Font, size, colors, position, speed, repeating a line from the keyboard |
 
 ## Compared with Immersive Translate, Language Reactor, eJOY and Trancy
@@ -84,7 +84,7 @@ What the others offer is from their own pages, read on 31 December 2026. "Not me
 ## What it does not do
 
 - **There is no word book.** You cannot look up a word with a click, or save words to learn later.
-- **Chrome's built-in translator is a stopgap.** In our own test it scored 31 of 100, and about six lines in ten had a serious mistake. The best AI models come close to 90. Connect one for a translation worth reading.
+- **Chrome's built-in translator is a stopgap.** In our own test it scored 31 of 100, and about six lines in ten had a serious mistake. The best AI models come close to 90. Connect one for a translation worth reading. In Edge, Edge's own built-in translator takes its place.
 - It is for Google Chrome 138 or later, or Microsoft Edge 148 or later, on a computer, not for Firefox, Safari, phones or TVs.
 - Translate needs subtitles in the language you choose. For a video without them there is Transcribe: it finds out by itself which of 54 languages it hears.
 
